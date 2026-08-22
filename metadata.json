@@ -1,0 +1,6 @@
+{
+  "name": "YEI APPAREL",
+  "description": "Tienda de moda femenina y catálogo editorial de la colección 2026 de YEI APPAREL, con vestidos, tops, sastrería y carrito de compras.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,1 @@
+var e=`/assets/look-1-BtzlJXQk.jpg`;export{e as t};

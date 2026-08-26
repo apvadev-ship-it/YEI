@@ -1,7 +1,7 @@
 import { n as __toESM } from "../_runtime.mjs";
 import { t as require_jsx_dev_runtime } from "../_libs/react.mjs";
 import { n as require_react } from "../_libs/react+tanstack__react-query.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/products-DQ9mNAcG.js
+//#region node_modules/.nitro/vite/services/ssr/assets/products-DW6AoPBn.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_dev_runtime = require_jsx_dev_runtime();
 var _jsxFileName = "/root/app/code/src/lib/cart.tsx";
@@ -123,9 +123,9 @@ var products = [
 	},
 	{
 		slug: "camisa-seda-marfil",
-		name: "Camisa Seda Marfil",
+		name: "Nala negro",
 		category: "Tops",
-		price: 229e3,
+		price: 12e4,
 		images: ["https://cdn.builder.io/api/v1/image/assets%2Fd593854069c14b2bb2cc8227c9adc563%2Ffda4d2ea1ec14fcf869a672d641d7312", "https://cdn.builder.io/api/v1/image/assets%2Fd593854069c14b2bb2cc8227c9adc563%2F37d99a14b43d4a969f449943b0c7b836"],
 		alt: "Modelo con camisa de seda marfil y falda midi beige YEI",
 		description: "Camisa amplia en seda lavada, puño alto y caída perfecta. Se lleva dentro, fuera y de todas las formas posibles.",

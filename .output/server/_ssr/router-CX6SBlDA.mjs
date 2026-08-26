@@ -3,12 +3,12 @@ import { a as AnimatePresence } from "../_libs/framer-motion+[...].mjs";
 import { t as require_jsx_dev_runtime } from "../_libs/react.mjs";
 import { n as require_react, t as QueryClientProvider } from "../_libs/react+tanstack__react-query.mjs";
 import { t as motion } from "../_libs/motion.mjs";
-import { n as formatPrice, o as useCart, t as CartProvider } from "./products-DQ9mNAcG.mjs";
+import { n as formatPrice, o as useCart, t as CartProvider } from "./products-DW6AoPBn.mjs";
 import { _ as useRouter, c as HeadContent, d as createRouter, f as Outlet, g as Link, h as createRootRouteWithContext, l as useLocation, m as createFileRoute, p as lazyRouteComponent, s as Scripts } from "../_libs/@tanstack/react-router+[...].mjs";
-import { t as Route$4 } from "./producto._slug-DLqrUKG2.mjs";
+import { t as Route$4 } from "./producto._slug-C4bIu0oU.mjs";
 import { i as Trash2, o as Sparkles, s as ShoppingBag, t as X, y as ChevronDown } from "../_libs/lucide-react.mjs";
 import { t as QueryClient } from "../_libs/tanstack__query-core.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/router-DVRG-02u.js
+//#region node_modules/.nitro/vite/services/ssr/assets/router-CX6SBlDA.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_dev_runtime = require_jsx_dev_runtime();
 var styles_default = "/assets/styles-B-R8VyAu.css";
@@ -1285,7 +1285,7 @@ function RootComponent() {
 		columnNumber: 5
 	}, this);
 }
-var $$splitComponentImporter$2 = () => import("./routes-BIRMtCGk.mjs");
+var $$splitComponentImporter$2 = () => import("./routes-CHvuqT4V.mjs");
 var Route$2 = createFileRoute("/")({
 	head: () => ({
 		meta: [
@@ -1343,7 +1343,7 @@ var Route$1 = createFileRoute("/historia")({
 	}),
 	component: lazyRouteComponent($$splitComponentImporter$1, "component")
 });
-var $$splitComponentImporter = () => import("./tienda-DkwhSwzl.mjs");
+var $$splitComponentImporter = () => import("./tienda-BY41BE1T.mjs");
 var Route = createFileRoute("/tienda")({
 	head: () => ({
 		meta: [

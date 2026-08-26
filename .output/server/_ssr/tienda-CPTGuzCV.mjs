@@ -1,9 +1,9 @@
 import { t as require_jsx_dev_runtime } from "../_libs/react.mjs";
 import { t as Reveal } from "./Reveal-Bqu7TVky.mjs";
-import { a as products } from "./products-CK0XnWVa.mjs";
-import { t as ProductCard } from "./ProductCard-BK1J5cg1.mjs";
+import { a as products } from "./products-DiVwB7vp.mjs";
+import { t as ProductCard } from "./ProductCard-Bo_y6dP_.mjs";
 import { t as Marquee } from "./Marquee-CqDuBXM9.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/tienda-DkM_HTCF.js
+//#region node_modules/.nitro/vite/services/ssr/assets/tienda-CPTGuzCV.js
 var import_jsx_dev_runtime = require_jsx_dev_runtime();
 var _jsxFileName = "/root/app/code/src/routes/tienda.tsx?tsr-split=component";
 function Tienda() {

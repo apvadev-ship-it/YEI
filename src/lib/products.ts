@@ -55,9 +55,9 @@ export const products: Product[] = [
   },
   {
     slug: "blazer-chocolate-atelier",
-    name: "Blazer Chocolate Atelier",
+    name: "Besties blanco",
     category: "Nueva colección",
-    price: 459000,
+    price: 140000,
     images: [
       "https://cdn.builder.io/api/v1/image/assets%2Fd593854069c14b2bb2cc8227c9adc563%2Ff74a63c8b5744d5fadfa0faa01148b54",
       "https://cdn.builder.io/api/v1/image/assets%2Fd593854069c14b2bb2cc8227c9adc563%2F1c9dcd6f0fee4986b31c69c7ad56d4c9",

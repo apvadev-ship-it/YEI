@@ -6,8 +6,6 @@ import {
   Check,
   Copy,
   ArrowRight,
-  Sparkles,
-  Tag,
   Maximize2,
   X,
   Eye,
@@ -41,7 +39,7 @@ interface ExpandedImage {
   img: string;
   name: string;
   slug: string;
-  price: string;
+  price?: string;
   category: string;
   description: string;
 }
@@ -162,13 +160,6 @@ function Home() {
 
         <div className="mx-auto max-w-[1500px]">
           <Reveal className="text-center max-w-3xl mx-auto">
-            <div className="inline-flex items-center gap-2 notch-frame-sm bg-chocolate/10 px-4 py-1.5 text-terracota mb-3">
-              <Sparkles className="h-3.5 w-3.5" />
-              <span className="eyebrow text-xs tracking-widest font-bold">
-                ✦ Selección Emblemática ✦
-              </span>
-            </div>
-
             <h2 className="font-display text-4xl leading-[0.95] sm:text-6xl md:text-7xl lg:text-8xl xl:text-9xl text-chocolate font-medium">
               Lo más destacado de{" "}
               <span className="italic text-terracota font-normal block sm:inline">
@@ -188,9 +179,9 @@ function Home() {
             <div className="grid gap-6 sm:gap-8">
               <EditorialTile
                 img={look1}
-                name="Vestido Satín Eterno"
+                name="Nala"
                 slug="vestido-satin-eterno"
-                price="$380.000 COP"
+                price="$120.000 COP"
                 category="Vestido de Noche"
                 description="Confeccionado en satín de alto gramaje con caída líquida y escote geométrico."
                 ratio="aspect-[3/4.2] sm:aspect-[3/4.4]"
@@ -199,9 +190,9 @@ function Home() {
                 onExpand={() =>
                   setExpandedImage({
                     img: look1,
-                    name: "Vestido Satín Eterno",
+                    name: "Nala",
                     slug: "vestido-satin-eterno",
-                    price: "$380.000 COP",
+                    price: "$120.000 COP",
                     category: "Vestido de Noche",
                     description:
                       "Confeccionado en satín de alto gramaje con caída líquida y escote geométrico. Silueta ajustada al bies.",
@@ -210,9 +201,9 @@ function Home() {
               />
               <EditorialTile
                 img={look4}
-                name="Camisa Seda Marfil"
+                name="Emiliana"
                 slug="camisa-seda-marfil"
-                price="$290.000 COP"
+                price="$150.000 COP"
                 category="Sastrería & Seda"
                 description="Seda 100% natural en tono marfil con cuello estructurado y botones en tono a juego."
                 ratio="aspect-[3/4.2] sm:aspect-[3/4.4]"
@@ -220,9 +211,9 @@ function Home() {
                 onExpand={() =>
                   setExpandedImage({
                     img: look4,
-                    name: "Camisa Seda Marfil",
+                    name: "Emiliana",
                     slug: "camisa-seda-marfil",
-                    price: "$290.000 COP",
+                    price: "$150.000 COP",
                     category: "Sastrería & Seda",
                     description:
                       "Seda 100% natural en tono marfil con cuello estructurado y botones en tono a juego.",
@@ -235,9 +226,8 @@ function Home() {
             <div className="grid gap-6 sm:gap-8 lg:-translate-y-2">
               <EditorialTile
                 img={look2}
-                name="Top Tejido Terracota"
+                name="Piezas unicas"
                 slug="top-tejido-terracota"
-                price="$220.000 COP"
                 category="Prenda de Punto"
                 description="Tejido fino en punto Milano en color terracota de textura envolvente y diseño de autor."
                 ratio="aspect-[3/4.4] sm:aspect-[3/4.6]"
@@ -247,9 +237,8 @@ function Home() {
                 onExpand={() =>
                   setExpandedImage({
                     img: look2,
-                    name: "Top Tejido Terracota",
+                    name: "Piezas unicas",
                     slug: "top-tejido-terracota",
-                    price: "$220.000 COP",
                     category: "Prenda de Punto",
                     description:
                       "Tejido fino en punto Milano en color terracota de textura envolvente y diseño de autor.",
@@ -258,9 +247,8 @@ function Home() {
               />
               <EditorialTile
                 img={story}
-                name="Drapeado Atelier Terracota"
+                name="Piezas unicas"
                 slug="top-tejido-terracota"
-                price="$310.000 COP"
                 category="Detalle de Confección"
                 description="Acabados a mano en satín pesado y costuras anatómicas pulidas al milímetro."
                 ratio="aspect-[3/4.4] sm:aspect-[3/4.6]"
@@ -270,9 +258,8 @@ function Home() {
                 onExpand={() =>
                   setExpandedImage({
                     img: story,
-                    name: "Drapeado Atelier Terracota",
+                    name: "Piezas unicas",
                     slug: "top-tejido-terracota",
-                    price: "$310.000 COP",
                     category: "Detalle de Confección",
                     description:
                       "Acabados a mano en satín pesado y costuras anatómicas pulidas al milímetro.",
@@ -285,9 +272,9 @@ function Home() {
             <div className="grid gap-6 sm:gap-8">
               <EditorialTile
                 img={look3}
-                name="Blazer Chocolate Atelier"
+                name="Madrileño"
                 slug="blazer-chocolate-atelier"
-                price="$460.000 COP"
+                price="$150.000 COP"
                 category="Sastrería de Autor"
                 description="Estructura anatómica con hombreras suaves y forro en satín tono café tostado."
                 ratio="aspect-[3/4.2] sm:aspect-[3/4.4]"
@@ -295,9 +282,9 @@ function Home() {
                 onExpand={() =>
                   setExpandedImage({
                     img: look3,
-                    name: "Blazer Chocolate Atelier",
+                    name: "Madrileño",
                     slug: "blazer-chocolate-atelier",
-                    price: "$460.000 COP",
+                    price: "$150.000 COP",
                     category: "Sastrería de Autor",
                     description:
                       "Estructura anatómica con hombreras suaves y forro en satín tono café tostado.",
@@ -306,9 +293,9 @@ function Home() {
               />
               <EditorialTile
                 img={look5}
-                name="Vestido Noche Tinta"
+                name="Nala Rosa"
                 slug="vestido-noche-tinta"
-                price="$390.000 COP"
+                price="$120.000 COP"
                 category="Alta Noche"
                 description="Vestido midi en color tinta profunda con espalda descubierta y drapeado artesanal."
                 ratio="aspect-[3/4.2] sm:aspect-[3/4.4]"
@@ -318,9 +305,9 @@ function Home() {
                 onExpand={() =>
                   setExpandedImage({
                     img: look5,
-                    name: "Vestido Noche Tinta",
+                    name: "Nala Rosa",
                     slug: "vestido-noche-tinta",
-                    price: "$390.000 COP",
+                    price: "$120.000 COP",
                     category: "Alta Noche",
                     description:
                       "Vestido midi en color tinta profunda con espalda descubierta y drapeado artesanal.",
@@ -437,13 +424,6 @@ function Home() {
                 {/* Lado izquierdo */}
                 <div className="lg:col-span-6">
                   <Reveal>
-                    <div className="inline-flex items-center gap-2 notch-frame-sm bg-chocolate/10 px-4 py-1.5 text-terracota mb-3">
-                      <Tag className="h-3.5 w-3.5" />
-                      <span className="eyebrow text-xs tracking-[0.3em] font-bold">
-                        ✦ CÍRCULO PRIVADO ATELIER ✦
-                      </span>
-                    </div>
-
                     <h2 className="mt-3 font-display text-4xl leading-[0.95] text-chocolate md:text-5xl lg:text-7xl xl:text-8xl font-medium">
                       Únete & recibe <br className="hidden sm:block" />
                       <span className="italic text-terracota font-normal">
@@ -456,15 +436,6 @@ function Home() {
                       tu beneficio de bienvenida en tu primera compra,
                       invitaciones a preventas y lanzamientos exclusivos.
                     </p>
-
-                    <div className="mt-8 flex flex-wrap gap-4 text-xs lg:text-sm font-mono">
-                      <span className="notch-frame-sm bg-chocolate/5 px-5 py-2.5 text-chocolate border border-chocolate/10 font-bold">
-                        ✦ 15% OFF INMEDIATO
-                      </span>
-                      <span className="notch-frame-sm bg-chocolate/5 px-5 py-2.5 text-chocolate border border-chocolate/10 font-bold">
-                        ✦ PREVENTAS PRIVÉ
-                      </span>
-                    </div>
                   </Reveal>
                 </div>
 
@@ -744,10 +715,6 @@ function ImageLightboxModal({
                     <h3 className="mt-2 font-display text-3xl sm:text-4xl lg:text-5xl font-medium text-chocolate leading-tight">
                       {item.name}
                     </h3>
-                    <p className="mt-3 font-mono text-xl sm:text-2xl font-bold text-terracota">
-                      {item.price}
-                    </p>
-
                     <p className="mt-5 text-sm sm:text-base text-chocolate/85 font-light leading-relaxed">
                       {item.description}
                     </p>

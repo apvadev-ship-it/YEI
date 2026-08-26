@@ -19,9 +19,9 @@ export type Product = {
 export const products: Product[] = [
   {
     slug: "vestido-satin-eterno",
-    name: "Vestido Satín Eterno",
+    name: "Besties negro",
     category: "Vestidos",
-    price: 389000,
+    price: 140000,
     images: [
       "https://cdn.builder.io/api/v1/image/assets%2Fd593854069c14b2bb2cc8227c9adc563%2F8144cff4382c4b919f879a081bcda7f7",
       "https://cdn.builder.io/api/v1/image/assets%2Fd593854069c14b2bb2cc8227c9adc563%2F044c6240a1f84213b55d7ae91f4e6fde",
@@ -37,9 +37,9 @@ export const products: Product[] = [
   },
   {
     slug: "top-tejido-terracota",
-    name: "Top Tejido Terracota",
+    name: "Confy negro",
     category: "Tops",
-    price: 179000,
+    price: 170000,
     images: [
       "https://cdn.builder.io/api/v1/image/assets%2Fd593854069c14b2bb2cc8227c9adc563%2Fb11348411e2c4d1b9a7aa9020eacd481",
       "https://cdn.builder.io/api/v1/image/assets%2Fd593854069c14b2bb2cc8227c9adc563%2Fe89a723bf4df4b8d9f86470de4d2e9e1",
@@ -55,9 +55,9 @@ export const products: Product[] = [
   },
   {
     slug: "blazer-chocolate-atelier",
-    name: "Blazer Chocolate Atelier",
+    name: "Besties blanco",
     category: "Nueva colección",
-    price: 459000,
+    price: 140000,
     images: [
       "https://cdn.builder.io/api/v1/image/assets%2Fd593854069c14b2bb2cc8227c9adc563%2Ff74a63c8b5744d5fadfa0faa01148b54",
       "https://cdn.builder.io/api/v1/image/assets%2Fd593854069c14b2bb2cc8227c9adc563%2F1c9dcd6f0fee4986b31c69c7ad56d4c9",
@@ -73,9 +73,9 @@ export const products: Product[] = [
   },
   {
     slug: "camisa-seda-marfil",
-    name: "Camisa Seda Marfil",
+    name: "Nala negro",
     category: "Tops",
-    price: 229000,
+    price: 120000,
     images: [
       "https://cdn.builder.io/api/v1/image/assets%2Fd593854069c14b2bb2cc8227c9adc563%2Ffda4d2ea1ec14fcf869a672d641d7312",
       "https://cdn.builder.io/api/v1/image/assets%2Fd593854069c14b2bb2cc8227c9adc563%2F37d99a14b43d4a969f449943b0c7b836",
@@ -91,9 +91,9 @@ export const products: Product[] = [
   },
   {
     slug: "vestido-noche-tinta",
-    name: "Vestido Noche Tinta",
+    name: "Madrileño rosa",
     category: "Vestidos",
-    price: 419000,
+    price: 150000,
     images: [
       "https://cdn.builder.io/api/v1/image/assets%2Fd593854069c14b2bb2cc8227c9adc563%2F17c8553838664916a71146ec888c3612",
       "https://cdn.builder.io/api/v1/image/assets%2Fd593854069c14b2bb2cc8227c9adc563%2F7e0677a2a07347f299b57ecf142f0d67",

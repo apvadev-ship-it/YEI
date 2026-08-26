@@ -3,12 +3,12 @@ import { t as require_jsx_dev_runtime } from "../_libs/react.mjs";
 import { n as require_react } from "../_libs/react+tanstack__react-query.mjs";
 import { t as motion } from "../_libs/motion.mjs";
 import { t as Reveal } from "./Reveal-Bqu7TVky.mjs";
-import { a as products, n as formatPrice, o as useCart } from "./products-uK0D2UAj.mjs";
+import { a as products, n as formatPrice, o as useCart } from "./products-CK0XnWVa.mjs";
 import { g as Link } from "../_libs/@tanstack/react-router+[...].mjs";
-import { t as Route } from "./producto._slug-D_qIhQjk.mjs";
+import { t as Route } from "./producto._slug-D1WutQY9.mjs";
 import { b as Check, p as Heart, x as ArrowRight } from "../_libs/lucide-react.mjs";
-import { t as ProductCard } from "./ProductCard-Cwz0ZYMR.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/producto._slug-CE7ILOkJ.js
+import { t as ProductCard } from "./ProductCard-BK1J5cg1.mjs";
+//#region node_modules/.nitro/vite/services/ssr/assets/producto._slug-jy30tTBF.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_dev_runtime = require_jsx_dev_runtime();
 var _jsxFileName = "/root/app/code/src/routes/producto.$slug.tsx?tsr-split=component";

@@ -1,7 +1,7 @@
 import { n as __toESM } from "../_runtime.mjs";
 import { t as require_jsx_dev_runtime } from "../_libs/react.mjs";
 import { n as require_react } from "../_libs/react+tanstack__react-query.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/products-uK0D2UAj.js
+//#region node_modules/.nitro/vite/services/ssr/assets/products-CK0XnWVa.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_dev_runtime = require_jsx_dev_runtime();
 var _jsxFileName = "/root/app/code/src/lib/cart.tsx";
@@ -78,9 +78,9 @@ var products = [
 	},
 	{
 		slug: "top-tejido-terracota",
-		name: "Top Tejido Terracota",
+		name: "Confy negro",
 		category: "Tops",
-		price: 179e3,
+		price: 17e4,
 		images: ["https://cdn.builder.io/api/v1/image/assets%2Fd593854069c14b2bb2cc8227c9adc563%2Fb11348411e2c4d1b9a7aa9020eacd481", "https://cdn.builder.io/api/v1/image/assets%2Fd593854069c14b2bb2cc8227c9adc563%2Fe89a723bf4df4b8d9f86470de4d2e9e1"],
 		alt: "Modelo con top tejido terracota y pantalón amplio marfil YEI",
 		description: "Tejido de canalé fino con manga tres cuartos. Un básico de carácter que eleva cualquier pantalón sastre.",

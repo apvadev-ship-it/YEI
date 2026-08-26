@@ -1,7 +1,7 @@
-import { r as getProductBySlug } from "./products-uK0D2UAj.mjs";
+import { r as getProductBySlug } from "./products-CK0XnWVa.mjs";
 import { j as notFound, m as createFileRoute, p as lazyRouteComponent } from "../_libs/@tanstack/react-router+[...].mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/producto._slug-D_qIhQjk.js
-var $$splitComponentImporter = () => import("./producto._slug-CE7ILOkJ.mjs");
+//#region node_modules/.nitro/vite/services/ssr/assets/producto._slug-D1WutQY9.js
+var $$splitComponentImporter = () => import("./producto._slug-jy30tTBF.mjs");
 var Route = createFileRoute("/producto/$slug")({
 	loader: ({ params }) => {
 		const product = getProductBySlug(params.slug);

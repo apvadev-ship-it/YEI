@@ -1,7 +1,7 @@
 import { n as __toESM } from "../_runtime.mjs";
 import { t as require_jsx_dev_runtime } from "../_libs/react.mjs";
 import { n as require_react } from "../_libs/react+tanstack__react-query.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/products-DiVwB7vp.js
+//#region node_modules/.nitro/vite/services/ssr/assets/products-DQ9mNAcG.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_dev_runtime = require_jsx_dev_runtime();
 var _jsxFileName = "/root/app/code/src/lib/cart.tsx";
@@ -100,9 +100,9 @@ var products = [
 	},
 	{
 		slug: "blazer-chocolate-atelier",
-		name: "Blazer Chocolate Atelier",
+		name: "Besties blanco",
 		category: "Nueva colección",
-		price: 459e3,
+		price: 14e4,
 		images: ["https://cdn.builder.io/api/v1/image/assets%2Fd593854069c14b2bb2cc8227c9adc563%2Ff74a63c8b5744d5fadfa0faa01148b54", "https://cdn.builder.io/api/v1/image/assets%2Fd593854069c14b2bb2cc8227c9adc563%2F1c9dcd6f0fee4986b31c69c7ad56d4c9"],
 		alt: "Detalle de blazer sastre en color chocolate profundo YEI",
 		description: "Sastrería estructurada en lana fría, hombro suave y solapa clásica. La pieza institucional de la casa.",

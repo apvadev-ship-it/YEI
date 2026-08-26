@@ -1,4 +1,4 @@
-//#region node_modules/.nitro/vite/services/ssr/assets/_tanstack-start-manifest_v-Dz47kq-Q.js
+//#region node_modules/.nitro/vite/services/ssr/assets/_tanstack-start-manifest_v-D-1_pjRP.js
 var tsrStartManifest = () => ({ routes: {
 	__root__: {
 		filePath: "/root/app/code/src/routes/__root.tsx",
@@ -8,20 +8,20 @@ var tsrStartManifest = () => ({ routes: {
 			"/tienda",
 			"/producto/$slug"
 		],
-		preloads: ["/assets/index-DmKjgGMq.js", "/assets/react-DOnn4PxY.js"],
+		preloads: ["/assets/index-C1s0upzU.js", "/assets/react-DOnn4PxY.js"],
 		scripts: [{ attrs: {
 			type: "module",
 			async: !0,
-			src: "/assets/index-DmKjgGMq.js"
+			src: "/assets/index-C1s0upzU.js"
 		} }]
 	},
 	"/": {
 		filePath: "/root/app/code/src/routes/index.tsx",
 		children: void 0,
 		preloads: [
-			"/assets/routes-BlZwRR0N.js",
-			"/assets/arrow-right-zDtmUxqg.js",
-			"/assets/ProductCard-BMqVM129.js",
+			"/assets/routes-A6Fun9GY.js",
+			"/assets/arrow-right-CryDcr43.js",
+			"/assets/ProductCard-CfCLswbK.js",
 			"/assets/look-1-wefnn_7m.js",
 			"/assets/Reveal-BZTXJb9P.js",
 			"/assets/Marquee-BD_ZTw4l.js"
@@ -40,8 +40,8 @@ var tsrStartManifest = () => ({ routes: {
 		filePath: "/root/app/code/src/routes/tienda.tsx",
 		children: void 0,
 		preloads: [
-			"/assets/tienda-BUI70kq-.js",
-			"/assets/ProductCard-BMqVM129.js",
+			"/assets/tienda-CnoPZ4Mk.js",
+			"/assets/ProductCard-CfCLswbK.js",
 			"/assets/Reveal-BZTXJb9P.js",
 			"/assets/Marquee-BD_ZTw4l.js"
 		]
@@ -50,9 +50,9 @@ var tsrStartManifest = () => ({ routes: {
 		filePath: "/root/app/code/src/routes/producto.$slug.tsx",
 		children: void 0,
 		preloads: [
-			"/assets/producto._slug-HU_CyaAT.js",
-			"/assets/arrow-right-zDtmUxqg.js",
-			"/assets/ProductCard-BMqVM129.js",
+			"/assets/producto._slug-DryPqWTr.js",
+			"/assets/arrow-right-CryDcr43.js",
+			"/assets/ProductCard-CfCLswbK.js",
 			"/assets/Reveal-BZTXJb9P.js"
 		]
 	}

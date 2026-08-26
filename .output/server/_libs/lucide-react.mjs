@@ -370,22 +370,6 @@ var Sparkles = createLucideIcon("sparkles", [
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var Tag = createLucideIcon("tag", [["path", {
-	d: "M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z",
-	key: "vktsd0"
-}], ["circle", {
-	cx: "7.5",
-	cy: "7.5",
-	r: ".5",
-	fill: "currentColor",
-	key: "kqv944"
-}]]);
-/**
-* @license lucide-react v0.575.0 - ISC
-*
-* This source code is licensed under the ISC license.
-* See the LICENSE file in the root directory of this source tree.
-*/
 var Trash2 = createLucideIcon("trash-2", [
 	["path", {
 		d: "M10 11v6",
@@ -468,4 +452,4 @@ var X = createLucideIcon("x", [["path", {
 	key: "d8bk6v"
 }]]);
 //#endregion
-export { ChevronRight as _, Tag as a, Check as b, Play as c, Maximize2 as d, Instagram as f, Copy as g, ExternalLink as h, Trash2 as i, Pause as l, Eye as m, VolumeX as n, Sparkles as o, Heart as p, Volume2 as r, ShoppingBag as s, X as t, MessageCircle as u, ChevronLeft as v, ArrowRight as x, ChevronDown as y };
+export { ChevronLeft as _, Sparkles as a, ArrowRight as b, Pause as c, Instagram as d, Heart as f, ChevronRight as g, Copy as h, Trash2 as i, MessageCircle as l, ExternalLink as m, VolumeX as n, ShoppingBag as o, Eye as p, Volume2 as r, Play as s, X as t, Maximize2 as u, ChevronDown as v, Check as y };

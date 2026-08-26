@@ -7,11 +7,11 @@ import { t as motion$1 } from "../_libs/motion.mjs";
 import { t as Reveal } from "./Reveal-Bqu7TVky.mjs";
 import { a as products, i as heroImage } from "./products-DoMR34Ps.mjs";
 import { g as Link } from "../_libs/@tanstack/react-router+[...].mjs";
-import { _ as ChevronRight, a as Tag, b as Check, c as Play, d as Maximize2, f as Instagram, g as Copy, h as ExternalLink, l as Pause, m as Eye, n as VolumeX, o as Sparkles, p as Heart, r as Volume2, s as ShoppingBag, t as X, u as MessageCircle, v as ChevronLeft, x as ArrowRight } from "../_libs/lucide-react.mjs";
+import { _ as ChevronLeft, b as ArrowRight, c as Pause, d as Instagram, f as Heart, g as ChevronRight, h as Copy, l as MessageCircle, m as ExternalLink, n as VolumeX, o as ShoppingBag, p as Eye, r as Volume2, s as Play, t as X, u as Maximize2, y as Check } from "../_libs/lucide-react.mjs";
 import { t as ProductCard } from "./ProductCard-JBRiAq2A.mjs";
 import { t as Marquee } from "./Marquee-CqDuBXM9.mjs";
 import { t as createClient } from "../_libs/supabase__supabase-js.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/routes-xe50nQOp.js
+//#region node_modules/.nitro/vite/services/ssr/assets/routes-DUkFtEHD.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_dev_runtime = require_jsx_dev_runtime();
 var supabaseUrl = "";
@@ -155,12 +155,12 @@ function InstagramSection() {
 		children: [
 			/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("div", { className: "pointer-events-none absolute -left-20 top-20 h-96 w-96 rotate-12 rounded-3xl border border-terracota/15 bg-terracota/5 blur-2xl" }, void 0, false, {
 				fileName: _jsxFileName$5,
-				lineNumber: 205,
+				lineNumber: 204,
 				columnNumber: 9
 			}, this),
 			/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("div", { className: "pointer-events-none absolute -right-20 bottom-10 h-96 w-96 -rotate-12 border border-chocolate/10 bg-chocolate/5 blur-2xl" }, void 0, false, {
 				fileName: _jsxFileName$5,
-				lineNumber: 206,
+				lineNumber: 205,
 				columnNumber: 9
 			}, this),
 			/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("div", {
@@ -168,25 +168,6 @@ function InstagramSection() {
 				children: [/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("div", {
 					className: "mx-auto max-w-4xl text-center mb-10 sm:mb-14",
 					children: /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(Reveal, { children: [
-						/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("div", {
-							className: "inline-flex items-center gap-2 notch-frame-sm bg-chocolate/10 px-5 py-2 text-terracota",
-							children: [/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(Instagram, { className: "h-4 w-4" }, void 0, false, {
-								fileName: _jsxFileName$5,
-								lineNumber: 213,
-								columnNumber: 17
-							}, this), /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("span", {
-								className: "eyebrow text-xs tracking-[0.3em] font-bold",
-								children: "✦ COMUNIDAD OFICIAL ✦"
-							}, void 0, false, {
-								fileName: _jsxFileName$5,
-								lineNumber: 214,
-								columnNumber: 17
-							}, this)]
-						}, void 0, true, {
-							fileName: _jsxFileName$5,
-							lineNumber: 212,
-							columnNumber: 15
-						}, this),
 						/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("h2", {
 							className: "mt-4 font-display text-4xl leading-[0.95] text-chocolate md:text-5xl lg:text-7xl xl:text-8xl font-medium",
 							children: [
@@ -197,13 +178,13 @@ function InstagramSection() {
 									children: "@yei.apparel"
 								}, void 0, false, {
 									fileName: _jsxFileName$5,
-									lineNumber: 221,
+									lineNumber: 213,
 									columnNumber: 17
 								}, this)
 							]
 						}, void 0, true, {
 							fileName: _jsxFileName$5,
-							lineNumber: 219,
+							lineNumber: 211,
 							columnNumber: 15
 						}, this),
 						/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("p", {
@@ -211,7 +192,7 @@ function InstagramSection() {
 							children: "Conéctate con nuestro universo visual: lanzamientos en vivo, sastrería de autor y el proceso creativo en tiempo real."
 						}, void 0, false, {
 							fileName: _jsxFileName$5,
-							lineNumber: 226,
+							lineNumber: 218,
 							columnNumber: 15
 						}, this),
 						/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("div", {
@@ -224,38 +205,38 @@ function InstagramSection() {
 								children: [
 									/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(Instagram, { className: "h-4 w-4 text-terracota" }, void 0, false, {
 										fileName: _jsxFileName$5,
-										lineNumber: 238,
+										lineNumber: 230,
 										columnNumber: 19
 									}, this),
 									/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("span", { children: "Seguir @yei.apparel" }, void 0, false, {
 										fileName: _jsxFileName$5,
-										lineNumber: 239,
+										lineNumber: 231,
 										columnNumber: 19
 									}, this),
 									/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(ExternalLink, { className: "h-3.5 w-3.5 opacity-70" }, void 0, false, {
 										fileName: _jsxFileName$5,
-										lineNumber: 240,
+										lineNumber: 232,
 										columnNumber: 19
 									}, this)
 								]
 							}, void 0, true, {
 								fileName: _jsxFileName$5,
-								lineNumber: 232,
+								lineNumber: 224,
 								columnNumber: 17
 							}, this)
 						}, void 0, false, {
 							fileName: _jsxFileName$5,
-							lineNumber: 231,
+							lineNumber: 223,
 							columnNumber: 15
 						}, this)
 					] }, void 0, true, {
 						fileName: _jsxFileName$5,
-						lineNumber: 211,
+						lineNumber: 210,
 						columnNumber: 13
 					}, this)
 				}, void 0, false, {
 					fileName: _jsxFileName$5,
-					lineNumber: 210,
+					lineNumber: 209,
 					columnNumber: 11
 				}, this), /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("div", {
 					className: "grid gap-4 sm:gap-6 grid-cols-2 md:grid-cols-3 lg:grid-cols-4 items-stretch",
@@ -269,12 +250,12 @@ function InstagramSection() {
 							onToggleLike: () => toggleLike(post.id, post.likes_count)
 						}, void 0, false, {
 							fileName: _jsxFileName$5,
-							lineNumber: 250,
+							lineNumber: 242,
 							columnNumber: 17
 						}, this)
 					}, post.id, false, {
 						fileName: _jsxFileName$5,
-						lineNumber: 249,
+						lineNumber: 241,
 						columnNumber: 15
 					}, this)), posts.slice(4).map((post, index) => /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(Reveal, {
 						delay: (index + 4) * 40,
@@ -286,28 +267,28 @@ function InstagramSection() {
 							onToggleLike: () => toggleLike(post.id, post.likes_count)
 						}, void 0, false, {
 							fileName: _jsxFileName$5,
-							lineNumber: 261,
+							lineNumber: 253,
 							columnNumber: 17
 						}, this)
 					}, post.id, false, {
 						fileName: _jsxFileName$5,
-						lineNumber: 260,
+						lineNumber: 252,
 						columnNumber: 15
 					}, this))]
 				}, void 0, true, {
 					fileName: _jsxFileName$5,
-					lineNumber: 247,
+					lineNumber: 239,
 					columnNumber: 11
 				}, this)]
 			}, void 0, true, {
 				fileName: _jsxFileName$5,
-				lineNumber: 208,
+				lineNumber: 207,
 				columnNumber: 9
 			}, this)
 		]
 	}, void 0, true, {
 		fileName: _jsxFileName$5,
-		lineNumber: 200,
+		lineNumber: 199,
 		columnNumber: 7
 	}, this), /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(InstagramReelModal, {
 		isOpen: isReelOpen,
@@ -315,11 +296,11 @@ function InstagramSection() {
 		onClose: () => setIsReelOpen(false)
 	}, void 0, false, {
 		fileName: _jsxFileName$5,
-		lineNumber: 274,
+		lineNumber: 266,
 		columnNumber: 7
 	}, this)] }, void 0, true, {
 		fileName: _jsxFileName$5,
-		lineNumber: 199,
+		lineNumber: 198,
 		columnNumber: 5
 	}, this);
 }
@@ -339,7 +320,7 @@ function InstagramImageCard({ post, isBig = false, isLiked, likeCount, onToggleL
 					className: "h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
 				}, void 0, false, {
 					fileName: _jsxFileName$5,
-					lineNumber: 300,
+					lineNumber: 292,
 					columnNumber: 11
 				}, this) : /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("img", {
 					src: post.image_url,
@@ -348,12 +329,12 @@ function InstagramImageCard({ post, isBig = false, isLiked, likeCount, onToggleL
 					className: "h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
 				}, void 0, false, {
 					fileName: _jsxFileName$5,
-					lineNumber: 310,
+					lineNumber: 302,
 					columnNumber: 11
 				}, this),
 				/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("div", { className: "absolute inset-0 bg-gradient-to-t from-chocolate/95 via-chocolate/50 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100 flex flex-col justify-between p-5 text-marfil" }, void 0, false, {
 					fileName: _jsxFileName$5,
-					lineNumber: 319,
+					lineNumber: 311,
 					columnNumber: 9
 				}, this),
 				/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("div", {
@@ -363,12 +344,12 @@ function InstagramImageCard({ post, isBig = false, isLiked, likeCount, onToggleL
 						children: post.tag || "@yei.apparel"
 					}, void 0, false, {
 						fileName: _jsxFileName$5,
-						lineNumber: 323,
+						lineNumber: 315,
 						columnNumber: 11
 					}, this)
 				}, void 0, false, {
 					fileName: _jsxFileName$5,
-					lineNumber: 322,
+					lineNumber: 314,
 					columnNumber: 9
 				}, this),
 				/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("button", {
@@ -381,12 +362,12 @@ function InstagramImageCard({ post, isBig = false, isLiked, likeCount, onToggleL
 					"aria-label": "Dar me gusta",
 					children: /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(Heart, { className: `h-4 w-4 ${isLiked ? "fill-marfil" : "text-chocolate"}` }, void 0, false, {
 						fileName: _jsxFileName$5,
-						lineNumber: 342,
+						lineNumber: 334,
 						columnNumber: 11
 					}, this)
 				}, void 0, false, {
 					fileName: _jsxFileName$5,
-					lineNumber: 329,
+					lineNumber: 321,
 					columnNumber: 9
 				}, this),
 				/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("div", {
@@ -396,7 +377,7 @@ function InstagramImageCard({ post, isBig = false, isLiked, likeCount, onToggleL
 						children: post.caption
 					}, void 0, false, {
 						fileName: _jsxFileName$5,
-						lineNumber: 349,
+						lineNumber: 341,
 						columnNumber: 11
 					}, this), /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("div", {
 						className: "mt-3 flex items-center justify-between border-t border-marfil/20 pt-3 text-[11px] font-mono",
@@ -406,36 +387,36 @@ function InstagramImageCard({ post, isBig = false, isLiked, likeCount, onToggleL
 								className: "inline-flex items-center gap-1 text-terracota font-bold",
 								children: [/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(Heart, { className: "h-3.5 w-3.5 fill-terracota" }, void 0, false, {
 									fileName: _jsxFileName$5,
-									lineNumber: 356,
+									lineNumber: 348,
 									columnNumber: 17
 								}, this), /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("span", { children: likeCount.toLocaleString("es-CO") }, void 0, false, {
 									fileName: _jsxFileName$5,
-									lineNumber: 357,
+									lineNumber: 349,
 									columnNumber: 17
 								}, this)]
 							}, void 0, true, {
 								fileName: _jsxFileName$5,
-								lineNumber: 355,
+								lineNumber: 347,
 								columnNumber: 15
 							}, this), post.comments_count && /* @__PURE__ */ (void 0)("span", {
 								className: "inline-flex items-center gap-1 text-nude/80",
 								children: [/* @__PURE__ */ (void 0)(MessageCircle, { className: "h-3.5 w-3.5" }, void 0, false, {
 									fileName: _jsxFileName$5,
-									lineNumber: 361,
+									lineNumber: 353,
 									columnNumber: 19
 								}, this), /* @__PURE__ */ (void 0)("span", { children: post.comments_count }, void 0, false, {
 									fileName: _jsxFileName$5,
-									lineNumber: 362,
+									lineNumber: 354,
 									columnNumber: 19
 								}, this)]
 							}, void 0, true, {
 								fileName: _jsxFileName$5,
-								lineNumber: 360,
+								lineNumber: 352,
 								columnNumber: 17
 							}, this)]
 						}, void 0, true, {
 							fileName: _jsxFileName$5,
-							lineNumber: 354,
+							lineNumber: 346,
 							columnNumber: 13
 						}, this), /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("a", {
 							href: "https://instagram.com/yei.apparel",
@@ -444,37 +425,37 @@ function InstagramImageCard({ post, isBig = false, isLiked, likeCount, onToggleL
 							className: "notch-frame-sm bg-terracota text-marfil px-2.5 py-1 text-[10px] tracking-wider hover:bg-terracota/90 transition-colors inline-flex items-center gap-1",
 							children: [/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("span", { children: "Ver en IG" }, void 0, false, {
 								fileName: _jsxFileName$5,
-								lineNumber: 373,
+								lineNumber: 365,
 								columnNumber: 15
 							}, this), /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(ExternalLink, { className: "h-3 w-3" }, void 0, false, {
 								fileName: _jsxFileName$5,
-								lineNumber: 374,
+								lineNumber: 366,
 								columnNumber: 15
 							}, this)]
 						}, void 0, true, {
 							fileName: _jsxFileName$5,
-							lineNumber: 367,
+							lineNumber: 359,
 							columnNumber: 13
 						}, this)]
 					}, void 0, true, {
 						fileName: _jsxFileName$5,
-						lineNumber: 353,
+						lineNumber: 345,
 						columnNumber: 11
 					}, this)]
 				}, void 0, true, {
 					fileName: _jsxFileName$5,
-					lineNumber: 348,
+					lineNumber: 340,
 					columnNumber: 9
 				}, this)
 			]
 		}, void 0, true, {
 			fileName: _jsxFileName$5,
-			lineNumber: 298,
+			lineNumber: 290,
 			columnNumber: 7
 		}, this)
 	}, void 0, false, {
 		fileName: _jsxFileName$5,
-		lineNumber: 297,
+		lineNumber: 289,
 		columnNumber: 5
 	}, this);
 }
@@ -503,7 +484,7 @@ function InstagramReelModal({ isOpen, reel, onClose }) {
 		"aria-hidden": "true"
 	}, void 0, false, {
 		fileName: _jsxFileName$5,
-		lineNumber: 415,
+		lineNumber: 407,
 		columnNumber: 11
 	}, this), /* @__PURE__ */ (void 0)("div", {
 		className: "fixed inset-0 z-[90] flex items-center justify-center p-4 sm:p-6 pointer-events-none",
@@ -539,19 +520,19 @@ function InstagramReelModal({ isOpen, reel, onClose }) {
 					className: "flex items-center gap-2.5",
 					children: [/* @__PURE__ */ (void 0)(Instagram, { className: "h-4 w-4 text-terracota" }, void 0, false, {
 						fileName: _jsxFileName$5,
-						lineNumber: 435,
+						lineNumber: 427,
 						columnNumber: 19
 					}, this), /* @__PURE__ */ (void 0)("span", {
 						className: "font-mono text-xs tracking-widest text-marfil font-bold",
 						children: "REEL DE INSTAGRAM · YEI APPAREL"
 					}, void 0, false, {
 						fileName: _jsxFileName$5,
-						lineNumber: 436,
+						lineNumber: 428,
 						columnNumber: 19
 					}, this)]
 				}, void 0, true, {
 					fileName: _jsxFileName$5,
-					lineNumber: 434,
+					lineNumber: 426,
 					columnNumber: 17
 				}, this), /* @__PURE__ */ (void 0)("button", {
 					type: "button",
@@ -560,17 +541,17 @@ function InstagramReelModal({ isOpen, reel, onClose }) {
 					className: "grid h-8 w-8 place-items-center rounded-full text-marfil hover:bg-marfil/15 transition-colors cursor-pointer",
 					children: /* @__PURE__ */ (void 0)(X, { className: "h-5 w-5" }, void 0, false, {
 						fileName: _jsxFileName$5,
-						lineNumber: 446,
+						lineNumber: 438,
 						columnNumber: 19
 					}, this)
 				}, void 0, false, {
 					fileName: _jsxFileName$5,
-					lineNumber: 440,
+					lineNumber: 432,
 					columnNumber: 17
 				}, this)]
 			}, void 0, true, {
 				fileName: _jsxFileName$5,
-				lineNumber: 433,
+				lineNumber: 425,
 				columnNumber: 15
 			}, this), /* @__PURE__ */ (void 0)("div", {
 				className: "relative aspect-[9/13] w-full overflow-hidden bg-black",
@@ -581,12 +562,12 @@ function InstagramReelModal({ isOpen, reel, onClose }) {
 						className: "h-full w-full object-cover transition-all duration-700"
 					}, void 0, false, {
 						fileName: _jsxFileName$5,
-						lineNumber: 452,
+						lineNumber: 444,
 						columnNumber: 17
 					}, this),
 					/* @__PURE__ */ (void 0)("div", { className: "absolute inset-0 bg-gradient-to-t from-chocolate via-transparent to-black/40 pointer-events-none" }, void 0, false, {
 						fileName: _jsxFileName$5,
-						lineNumber: 458,
+						lineNumber: 450,
 						columnNumber: 17
 					}, this),
 					/* @__PURE__ */ (void 0)("div", {
@@ -598,16 +579,16 @@ function InstagramReelModal({ isOpen, reel, onClose }) {
 							className: "grid h-10 w-10 place-items-center rounded-full bg-chocolate/70 backdrop-blur-md text-marfil hover:bg-chocolate transition-colors border border-marfil/20 cursor-pointer",
 							children: isMuted ? /* @__PURE__ */ (void 0)(VolumeX, { className: "h-4 w-4" }, void 0, false, {
 								fileName: _jsxFileName$5,
-								lineNumber: 469,
+								lineNumber: 461,
 								columnNumber: 23
 							}, this) : /* @__PURE__ */ (void 0)(Volume2, { className: "h-4 w-4 text-terracota" }, void 0, false, {
 								fileName: _jsxFileName$5,
-								lineNumber: 471,
+								lineNumber: 463,
 								columnNumber: 23
 							}, this)
 						}, void 0, false, {
 							fileName: _jsxFileName$5,
-							lineNumber: 462,
+							lineNumber: 454,
 							columnNumber: 19
 						}, this), /* @__PURE__ */ (void 0)("button", {
 							type: "button",
@@ -616,21 +597,21 @@ function InstagramReelModal({ isOpen, reel, onClose }) {
 							className: "grid h-10 w-10 place-items-center rounded-full bg-chocolate/70 backdrop-blur-md text-marfil hover:bg-chocolate transition-colors border border-marfil/20 cursor-pointer",
 							children: isPlaying ? /* @__PURE__ */ (void 0)(Pause, { className: "h-4 w-4" }, void 0, false, {
 								fileName: _jsxFileName$5,
-								lineNumber: 482,
+								lineNumber: 474,
 								columnNumber: 23
 							}, this) : /* @__PURE__ */ (void 0)(Play, { className: "h-4 w-4 fill-marfil" }, void 0, false, {
 								fileName: _jsxFileName$5,
-								lineNumber: 484,
+								lineNumber: 476,
 								columnNumber: 23
 							}, this)
 						}, void 0, false, {
 							fileName: _jsxFileName$5,
-							lineNumber: 475,
+							lineNumber: 467,
 							columnNumber: 19
 						}, this)]
 					}, void 0, true, {
 						fileName: _jsxFileName$5,
-						lineNumber: 461,
+						lineNumber: 453,
 						columnNumber: 17
 					}, this),
 					/* @__PURE__ */ (void 0)("div", {
@@ -642,7 +623,7 @@ function InstagramReelModal({ isOpen, reel, onClose }) {
 							children: "Silueta"
 						}, void 0, false, {
 							fileName: _jsxFileName$5,
-							lineNumber: 491,
+							lineNumber: 483,
 							columnNumber: 19
 						}, this), /* @__PURE__ */ (void 0)("button", {
 							type: "button",
@@ -651,12 +632,12 @@ function InstagramReelModal({ isOpen, reel, onClose }) {
 							children: "Textura"
 						}, void 0, false, {
 							fileName: _jsxFileName$5,
-							lineNumber: 502,
+							lineNumber: 494,
 							columnNumber: 19
 						}, this)]
 					}, void 0, true, {
 						fileName: _jsxFileName$5,
-						lineNumber: 490,
+						lineNumber: 482,
 						columnNumber: 17
 					}, this),
 					/* @__PURE__ */ (void 0)("div", {
@@ -669,12 +650,12 @@ function InstagramReelModal({ isOpen, reel, onClose }) {
 									style: { width: `${progress}%` }
 								}, void 0, false, {
 									fileName: _jsxFileName$5,
-									lineNumber: 518,
+									lineNumber: 510,
 									columnNumber: 21
 								}, this)
 							}, void 0, false, {
 								fileName: _jsxFileName$5,
-								lineNumber: 517,
+								lineNumber: 509,
 								columnNumber: 19
 							}, this),
 							/* @__PURE__ */ (void 0)("div", {
@@ -685,7 +666,7 @@ function InstagramReelModal({ isOpen, reel, onClose }) {
 										children: "✦ INSTAGRAM REEL · 2026 ✦"
 									}, void 0, false, {
 										fileName: _jsxFileName$5,
-										lineNumber: 526,
+										lineNumber: 518,
 										columnNumber: 23
 									}, this),
 									/* @__PURE__ */ (void 0)("h4", {
@@ -693,7 +674,7 @@ function InstagramReelModal({ isOpen, reel, onClose }) {
 										children: reel.video_title
 									}, void 0, false, {
 										fileName: _jsxFileName$5,
-										lineNumber: 529,
+										lineNumber: 521,
 										columnNumber: 23
 									}, this),
 									/* @__PURE__ */ (void 0)("p", {
@@ -701,17 +682,17 @@ function InstagramReelModal({ isOpen, reel, onClose }) {
 										children: reel.video_description
 									}, void 0, false, {
 										fileName: _jsxFileName$5,
-										lineNumber: 532,
+										lineNumber: 524,
 										columnNumber: 23
 									}, this)
 								] }, void 0, true, {
 									fileName: _jsxFileName$5,
-									lineNumber: 525,
+									lineNumber: 517,
 									columnNumber: 21
 								}, this)
 							}, void 0, false, {
 								fileName: _jsxFileName$5,
-								lineNumber: 524,
+								lineNumber: 516,
 								columnNumber: 19
 							}, this),
 							/* @__PURE__ */ (void 0)("div", {
@@ -723,16 +704,16 @@ function InstagramReelModal({ isOpen, reel, onClose }) {
 									className: "font-mono text-xs text-terracota hover:text-marfil transition-colors inline-flex items-center gap-1",
 									children: [/* @__PURE__ */ (void 0)(Instagram, { className: "h-3.5 w-3.5" }, void 0, false, {
 										fileName: _jsxFileName$5,
-										lineNumber: 545,
+										lineNumber: 537,
 										columnNumber: 23
 									}, this), /* @__PURE__ */ (void 0)("span", { children: "@yei.apparel" }, void 0, false, {
 										fileName: _jsxFileName$5,
-										lineNumber: 546,
+										lineNumber: 538,
 										columnNumber: 23
 									}, this)]
 								}, void 0, true, {
 									fileName: _jsxFileName$5,
-									lineNumber: 539,
+									lineNumber: 531,
 									columnNumber: 21
 								}, this), /* @__PURE__ */ (void 0)(Link, {
 									to: "/tienda",
@@ -740,51 +721,51 @@ function InstagramReelModal({ isOpen, reel, onClose }) {
 									className: "btn-yei notch-frame-sm bg-terracota text-marfil hover:bg-terracota/90 text-xs px-4 py-2 font-semibold tracking-wider inline-flex items-center gap-1.5",
 									children: [/* @__PURE__ */ (void 0)("span", { children: "Ver tienda" }, void 0, false, {
 										fileName: _jsxFileName$5,
-										lineNumber: 554,
+										lineNumber: 546,
 										columnNumber: 23
 									}, this), /* @__PURE__ */ (void 0)(ArrowRight, { className: "h-3 w-3" }, void 0, false, {
 										fileName: _jsxFileName$5,
-										lineNumber: 555,
+										lineNumber: 547,
 										columnNumber: 23
 									}, this)]
 								}, void 0, true, {
 									fileName: _jsxFileName$5,
-									lineNumber: 549,
+									lineNumber: 541,
 									columnNumber: 21
 								}, this)]
 							}, void 0, true, {
 								fileName: _jsxFileName$5,
-								lineNumber: 538,
+								lineNumber: 530,
 								columnNumber: 19
 							}, this)
 						]
 					}, void 0, true, {
 						fileName: _jsxFileName$5,
-						lineNumber: 516,
+						lineNumber: 508,
 						columnNumber: 17
 					}, this)
 				]
 			}, void 0, true, {
 				fileName: _jsxFileName$5,
-				lineNumber: 451,
+				lineNumber: 443,
 				columnNumber: 15
 			}, this)]
 		}, void 0, true, {
 			fileName: _jsxFileName$5,
-			lineNumber: 425,
+			lineNumber: 417,
 			columnNumber: 13
 		}, this)
 	}, void 0, false, {
 		fileName: _jsxFileName$5,
-		lineNumber: 424,
+		lineNumber: 416,
 		columnNumber: 11
 	}, this)] }, void 0, true, {
 		fileName: _jsxFileName$5,
-		lineNumber: 414,
+		lineNumber: 406,
 		columnNumber: 9
 	}, this) }, void 0, false, {
 		fileName: _jsxFileName$5,
-		lineNumber: 412,
+		lineNumber: 404,
 		columnNumber: 5
 	}, this);
 }
@@ -1973,54 +1954,32 @@ function Home() {
 				className: "mx-auto max-w-[1500px]",
 				children: [/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(Reveal, {
 					className: "text-center max-w-3xl mx-auto",
-					children: [
-						/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("div", {
-							className: "inline-flex items-center gap-2 notch-frame-sm bg-chocolate/10 px-4 py-1.5 text-terracota mb-3",
-							children: [/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(Sparkles, { className: "h-3.5 w-3.5" }, void 0, false, {
-								fileName: _jsxFileName,
-								lineNumber: 116,
-								columnNumber: 15
-							}, this), /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("span", {
-								className: "eyebrow text-xs tracking-widest font-bold",
-								children: "✦ Selección Emblemática ✦"
+					children: [/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("h2", {
+						className: "font-display text-4xl leading-[0.95] sm:text-6xl md:text-7xl lg:text-8xl xl:text-9xl text-chocolate font-medium",
+						children: [
+							"Lo más destacado de",
+							" ",
+							/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("span", {
+								className: "italic text-terracota font-normal block sm:inline",
+								children: "esta colección"
 							}, void 0, false, {
 								fileName: _jsxFileName,
 								lineNumber: 117,
 								columnNumber: 15
-							}, this)]
-						}, void 0, true, {
-							fileName: _jsxFileName,
-							lineNumber: 115,
-							columnNumber: 13
-						}, this),
-						/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("h2", {
-							className: "font-display text-4xl leading-[0.95] sm:text-6xl md:text-7xl lg:text-8xl xl:text-9xl text-chocolate font-medium",
-							children: [
-								"Lo más destacado de",
-								" ",
-								/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("span", {
-									className: "italic text-terracota font-normal block sm:inline",
-									children: "esta colección"
-								}, void 0, false, {
-									fileName: _jsxFileName,
-									lineNumber: 124,
-									columnNumber: 15
-								}, this)
-							]
-						}, void 0, true, {
-							fileName: _jsxFileName,
-							lineNumber: 122,
-							columnNumber: 13
-						}, this),
-						/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("p", {
-							className: "mt-5 text-sm sm:text-base text-chocolate/80 font-light max-w-xl mx-auto",
-							children: "Toca o haz clic en cualquier fotografía para expandirla en alta resolución y explorar el patronaje anatómico y las fibras nobles."
-						}, void 0, false, {
-							fileName: _jsxFileName,
-							lineNumber: 129,
-							columnNumber: 13
-						}, this)
-					]
+							}, this)
+						]
+					}, void 0, true, {
+						fileName: _jsxFileName,
+						lineNumber: 115,
+						columnNumber: 13
+					}, this), /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("p", {
+						className: "mt-5 text-sm sm:text-base text-chocolate/80 font-light max-w-xl mx-auto",
+						children: "Toca o haz clic en cualquier fotografía para expandirla en alta resolución y explorar el patronaje anatómico y las fibras nobles."
+					}, void 0, false, {
+						fileName: _jsxFileName,
+						lineNumber: 122,
+						columnNumber: 13
+					}, this)]
 				}, void 0, true, {
 					fileName: _jsxFileName,
 					lineNumber: 114,
@@ -2050,7 +2009,7 @@ function Home() {
 								})
 							}, void 0, false, {
 								fileName: _jsxFileName,
-								lineNumber: 139,
+								lineNumber: 132,
 								columnNumber: 15
 							}, this), /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(EditorialTile, {
 								img: look4,
@@ -2071,12 +2030,12 @@ function Home() {
 								})
 							}, void 0, false, {
 								fileName: _jsxFileName,
-								lineNumber: 147,
+								lineNumber: 140,
 								columnNumber: 15
 							}, this)]
 						}, void 0, true, {
 							fileName: _jsxFileName,
-							lineNumber: 138,
+							lineNumber: 131,
 							columnNumber: 13
 						}, this),
 						/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("div", {
@@ -2100,7 +2059,7 @@ function Home() {
 								})
 							}, void 0, false, {
 								fileName: _jsxFileName,
-								lineNumber: 159,
+								lineNumber: 152,
 								columnNumber: 15
 							}, this), /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(EditorialTile, {
 								img: story,
@@ -2121,12 +2080,12 @@ function Home() {
 								})
 							}, void 0, false, {
 								fileName: _jsxFileName,
-								lineNumber: 166,
+								lineNumber: 159,
 								columnNumber: 15
 							}, this)]
 						}, void 0, true, {
 							fileName: _jsxFileName,
-							lineNumber: 158,
+							lineNumber: 151,
 							columnNumber: 13
 						}, this),
 						/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("div", {
@@ -2150,7 +2109,7 @@ function Home() {
 								})
 							}, void 0, false, {
 								fileName: _jsxFileName,
-								lineNumber: 177,
+								lineNumber: 170,
 								columnNumber: 15
 							}, this), /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(EditorialTile, {
 								img: look5,
@@ -2173,18 +2132,18 @@ function Home() {
 								})
 							}, void 0, false, {
 								fileName: _jsxFileName,
-								lineNumber: 185,
+								lineNumber: 178,
 								columnNumber: 15
 							}, this)]
 						}, void 0, true, {
 							fileName: _jsxFileName,
-							lineNumber: 176,
+							lineNumber: 169,
 							columnNumber: 13
 						}, this)
 					]
 				}, void 0, true, {
 					fileName: _jsxFileName,
-					lineNumber: 136,
+					lineNumber: 129,
 					columnNumber: 11
 				}, this)]
 			}, void 0, true, {
@@ -2201,12 +2160,12 @@ function Home() {
 			className: "bg-marfil px-5",
 			children: /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(GeometricDivider, { variant: "stepped" }, void 0, false, {
 				fileName: _jsxFileName,
-				lineNumber: 200,
+				lineNumber: 193,
 				columnNumber: 9
 			}, this)
 		}, void 0, false, {
 			fileName: _jsxFileName,
-			lineNumber: 199,
+			lineNumber: 192,
 			columnNumber: 7
 		}, this),
 		/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("section", {
@@ -2221,7 +2180,7 @@ function Home() {
 							children: "✦ Piezas Favoritas ✦"
 						}, void 0, false, {
 							fileName: _jsxFileName,
-							lineNumber: 210,
+							lineNumber: 203,
 							columnNumber: 15
 						}, this), /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("h2", {
 							className: "mt-2 font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl text-chocolate font-medium overflow-hidden",
@@ -2242,16 +2201,16 @@ function Home() {
 								blobPosition: -100
 							}, void 0, false, {
 								fileName: _jsxFileName,
-								lineNumber: 214,
+								lineNumber: 207,
 								columnNumber: 17
 							}, this)
 						}, void 0, false, {
 							fileName: _jsxFileName,
-							lineNumber: 213,
+							lineNumber: 206,
 							columnNumber: 15
 						}, this)] }, void 0, true, {
 							fileName: _jsxFileName,
-							lineNumber: 209,
+							lineNumber: 202,
 							columnNumber: 13
 						}, this), /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("div", {
 							className: "flex gap-3",
@@ -2264,12 +2223,12 @@ function Home() {
 									strokeWidth: 1.6
 								}, void 0, false, {
 									fileName: _jsxFileName,
-									lineNumber: 219,
+									lineNumber: 212,
 									columnNumber: 17
 								}, this)
 							}, void 0, false, {
 								fileName: _jsxFileName,
-								lineNumber: 218,
+								lineNumber: 211,
 								columnNumber: 15
 							}, this), /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("button", {
 								onClick: () => scrollBy(1),
@@ -2280,22 +2239,22 @@ function Home() {
 									strokeWidth: 1.6
 								}, void 0, false, {
 									fileName: _jsxFileName,
-									lineNumber: 222,
+									lineNumber: 215,
 									columnNumber: 17
 								}, this)
 							}, void 0, false, {
 								fileName: _jsxFileName,
-								lineNumber: 221,
+								lineNumber: 214,
 								columnNumber: 15
 							}, this)]
 						}, void 0, true, {
 							fileName: _jsxFileName,
-							lineNumber: 217,
+							lineNumber: 210,
 							columnNumber: 13
 						}, this)]
 					}, void 0, true, {
 						fileName: _jsxFileName,
-						lineNumber: 208,
+						lineNumber: 201,
 						columnNumber: 11
 					}, this),
 					/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("div", {
@@ -2307,22 +2266,22 @@ function Home() {
 								delay: idx * 100,
 								children: /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(ProductCard, { product: p }, void 0, false, {
 									fileName: _jsxFileName,
-									lineNumber: 230,
+									lineNumber: 223,
 									columnNumber: 19
 								}, this)
 							}, void 0, false, {
 								fileName: _jsxFileName,
-								lineNumber: 229,
+								lineNumber: 222,
 								columnNumber: 17
 							}, this)
 						}, p.slug, false, {
 							fileName: _jsxFileName,
-							lineNumber: 228,
+							lineNumber: 221,
 							columnNumber: 39
 						}, this))
 					}, void 0, false, {
 						fileName: _jsxFileName,
-						lineNumber: 227,
+						lineNumber: 220,
 						columnNumber: 11
 					}, this),
 					/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(Reveal, {
@@ -2335,69 +2294,69 @@ function Home() {
 								children: "✦ ¿Quieres ver más? ✦"
 							}, void 0, false, {
 								fileName: _jsxFileName,
-								lineNumber: 237,
+								lineNumber: 230,
 								columnNumber: 15
 							}, this), /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("p", {
 								className: "mt-3 font-display text-4xl italic transition-colors duration-500 group-hover:text-terracota lg:text-6xl text-chocolate",
 								children: "Ver el catálogo completo"
 							}, void 0, false, {
 								fileName: _jsxFileName,
-								lineNumber: 238,
+								lineNumber: 231,
 								columnNumber: 15
 							}, this)]
 						}, void 0, true, {
 							fileName: _jsxFileName,
-							lineNumber: 236,
+							lineNumber: 229,
 							columnNumber: 13
 						}, this)
 					}, void 0, false, {
 						fileName: _jsxFileName,
-						lineNumber: 235,
+						lineNumber: 228,
 						columnNumber: 11
 					}, this)
 				]
 			}, void 0, true, {
 				fileName: _jsxFileName,
-				lineNumber: 207,
+				lineNumber: 200,
 				columnNumber: 9
 			}, this)
 		}, void 0, false, {
 			fileName: _jsxFileName,
-			lineNumber: 206,
+			lineNumber: 199,
 			columnNumber: 7
 		}, this),
 		/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("div", {
 			className: "bg-nude/40 px-5",
 			children: /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(GeometricDivider, { variant: "asymmetric" }, void 0, false, {
 				fileName: _jsxFileName,
-				lineNumber: 248,
+				lineNumber: 241,
 				columnNumber: 9
 			}, this)
 		}, void 0, false, {
 			fileName: _jsxFileName,
-			lineNumber: 247,
+			lineNumber: 240,
 			columnNumber: 7
 		}, this),
 		/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(InstagramSection, {}, void 0, false, {
 			fileName: _jsxFileName,
-			lineNumber: 254,
+			lineNumber: 247,
 			columnNumber: 7
 		}, this),
 		/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(CountdownCTA, {}, void 0, false, {
 			fileName: _jsxFileName,
-			lineNumber: 257,
+			lineNumber: 250,
 			columnNumber: 7
 		}, this),
 		/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("div", {
 			className: "bg-nude px-5",
 			children: /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(GeometricDivider, { variant: "diamonds" }, void 0, false, {
 				fileName: _jsxFileName,
-				lineNumber: 261,
+				lineNumber: 254,
 				columnNumber: 9
 			}, this)
 		}, void 0, false, {
 			fileName: _jsxFileName,
-			lineNumber: 260,
+			lineNumber: 253,
 			columnNumber: 7
 		}, this),
 		/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("section", {
@@ -2412,87 +2371,43 @@ function Home() {
 							className: "grid items-center gap-12 lg:grid-cols-12 lg:gap-16",
 							children: [/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("div", {
 								className: "lg:col-span-6",
-								children: /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(Reveal, { children: [
-									/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("div", {
-										className: "inline-flex items-center gap-2 notch-frame-sm bg-chocolate/10 px-4 py-1.5 text-terracota mb-3",
-										children: [/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(Tag, { className: "h-3.5 w-3.5" }, void 0, false, {
+								children: /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(Reveal, { children: [/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("h2", {
+									className: "mt-3 font-display text-4xl leading-[0.95] text-chocolate md:text-5xl lg:text-7xl xl:text-8xl font-medium",
+									children: [
+										"Únete & recibe ",
+										/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("br", { className: "hidden sm:block" }, void 0, false, {
 											fileName: _jsxFileName,
-											lineNumber: 277,
-											columnNumber: 23
-										}, this), /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("span", {
-											className: "eyebrow text-xs tracking-[0.3em] font-bold",
-											children: "✦ CÍRCULO PRIVADO ATELIER ✦"
+											lineNumber: 270,
+											columnNumber: 38
+										}, this),
+										/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("span", {
+											className: "italic text-terracota font-normal",
+											children: "15% de cortesía"
 										}, void 0, false, {
 											fileName: _jsxFileName,
-											lineNumber: 278,
+											lineNumber: 271,
 											columnNumber: 23
-										}, this)]
-									}, void 0, true, {
-										fileName: _jsxFileName,
-										lineNumber: 276,
-										columnNumber: 21
-									}, this),
-									/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("h2", {
-										className: "mt-3 font-display text-4xl leading-[0.95] text-chocolate md:text-5xl lg:text-7xl xl:text-8xl font-medium",
-										children: [
-											"Únete & recibe ",
-											/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("br", { className: "hidden sm:block" }, void 0, false, {
-												fileName: _jsxFileName,
-												lineNumber: 284,
-												columnNumber: 38
-											}, this),
-											/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("span", {
-												className: "italic text-terracota font-normal",
-												children: "15% de cortesía"
-											}, void 0, false, {
-												fileName: _jsxFileName,
-												lineNumber: 285,
-												columnNumber: 23
-											}, this)
-										]
-									}, void 0, true, {
-										fileName: _jsxFileName,
-										lineNumber: 283,
-										columnNumber: 21
-									}, this),
-									/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("p", {
-										className: "mt-5 text-base leading-relaxed text-chocolate/80 lg:text-lg font-light max-w-md",
-										children: "Suscríbete a nuestra correspondencia privada para obtener tu beneficio de bienvenida en tu primera compra, invitaciones a preventas y lanzamientos exclusivos."
-									}, void 0, false, {
-										fileName: _jsxFileName,
-										lineNumber: 290,
-										columnNumber: 21
-									}, this),
-									/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("div", {
-										className: "mt-8 flex flex-wrap gap-4 text-xs lg:text-sm font-mono",
-										children: [/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("span", {
-											className: "notch-frame-sm bg-chocolate/5 px-5 py-2.5 text-chocolate border border-chocolate/10 font-bold",
-											children: "✦ 15% OFF INMEDIATO"
-										}, void 0, false, {
-											fileName: _jsxFileName,
-											lineNumber: 297,
-											columnNumber: 23
-										}, this), /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("span", {
-											className: "notch-frame-sm bg-chocolate/5 px-5 py-2.5 text-chocolate border border-chocolate/10 font-bold",
-											children: "✦ PREVENTAS PRIVÉ"
-										}, void 0, false, {
-											fileName: _jsxFileName,
-											lineNumber: 300,
-											columnNumber: 23
-										}, this)]
-									}, void 0, true, {
-										fileName: _jsxFileName,
-										lineNumber: 296,
-										columnNumber: 21
-									}, this)
-								] }, void 0, true, {
+										}, this)
+									]
+								}, void 0, true, {
 									fileName: _jsxFileName,
-									lineNumber: 275,
+									lineNumber: 269,
+									columnNumber: 21
+								}, this), /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("p", {
+									className: "mt-5 text-base leading-relaxed text-chocolate/80 lg:text-lg font-light max-w-md",
+									children: "Suscríbete a nuestra correspondencia privada para obtener tu beneficio de bienvenida en tu primera compra, invitaciones a preventas y lanzamientos exclusivos."
+								}, void 0, false, {
+									fileName: _jsxFileName,
+									lineNumber: 276,
+									columnNumber: 21
+								}, this)] }, void 0, true, {
+									fileName: _jsxFileName,
+									lineNumber: 268,
 									columnNumber: 19
 								}, this)
 							}, void 0, false, {
 								fileName: _jsxFileName,
-								lineNumber: 274,
+								lineNumber: 267,
 								columnNumber: 17
 							}, this), /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("div", {
 								className: "lg:col-span-6 mt-10 lg:mt-0",
@@ -2506,7 +2421,7 @@ function Home() {
 												children: "Ingresa tu correo para desbloquear el beneficio:"
 											}, void 0, false, {
 												fileName: _jsxFileName,
-												lineNumber: 311,
+												lineNumber: 288,
 												columnNumber: 25
 											}, this),
 											/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("form", {
@@ -2519,7 +2434,7 @@ function Home() {
 														children: "Correo electrónico"
 													}, void 0, false, {
 														fileName: _jsxFileName,
-														lineNumber: 315,
+														lineNumber: 292,
 														columnNumber: 27
 													}, this),
 													/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("input", {
@@ -2532,7 +2447,7 @@ function Home() {
 														className: "w-full notch-frame-sm border border-chocolate/20 bg-marfil px-5 py-4 text-sm lg:text-base text-chocolate placeholder:text-chocolate/45 outline-none transition-all focus:border-terracota focus:bg-marfil sm:flex-1"
 													}, void 0, false, {
 														fileName: _jsxFileName,
-														lineNumber: 318,
+														lineNumber: 295,
 														columnNumber: 27
 													}, this),
 													/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("button", {
@@ -2540,22 +2455,22 @@ function Home() {
 														className: "btn-yei notch-frame-sm shrink-0 bg-chocolate text-marfil hover:bg-chocolate/90 shadow-lg px-8 py-4 font-semibold tracking-widest text-xs lg:text-sm cursor-pointer",
 														children: [/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("span", { children: "Canjear" }, void 0, false, {
 															fileName: _jsxFileName,
-															lineNumber: 320,
+															lineNumber: 297,
 															columnNumber: 29
 														}, this), /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(ArrowRight, { className: "h-4 w-4 text-terracota" }, void 0, false, {
 															fileName: _jsxFileName,
-															lineNumber: 321,
+															lineNumber: 298,
 															columnNumber: 29
 														}, this)]
 													}, void 0, true, {
 														fileName: _jsxFileName,
-														lineNumber: 319,
+														lineNumber: 296,
 														columnNumber: 27
 													}, this)
 												]
 											}, void 0, true, {
 												fileName: _jsxFileName,
-												lineNumber: 314,
+												lineNumber: 291,
 												columnNumber: 25
 											}, this),
 											/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("p", {
@@ -2563,13 +2478,13 @@ function Home() {
 												children: "Al suscribirte aceptas recibir novedades editoriales de YEI. Puedes darte de baja en cualquier momento."
 											}, void 0, false, {
 												fileName: _jsxFileName,
-												lineNumber: 324,
+												lineNumber: 301,
 												columnNumber: 25
 											}, this)
 										]
 									}, void 0, true, {
 										fileName: _jsxFileName,
-										lineNumber: 310,
+										lineNumber: 287,
 										columnNumber: 36
 									}, this) : /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("div", {
 										className: "notch-frame-sm bg-marfil p-6 sm:p-10 border-2 border-terracota/50 shadow-md",
@@ -2579,35 +2494,35 @@ function Home() {
 												className: "grid h-9 w-9 place-items-center bg-terracota text-marfil notch-frame-sm",
 												children: /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(Check, { className: "h-5 w-5 stroke-[2.5]" }, void 0, false, {
 													fileName: _jsxFileName,
-													lineNumber: 331,
+													lineNumber: 308,
 													columnNumber: 29
 												}, this)
 											}, void 0, false, {
 												fileName: _jsxFileName,
-												lineNumber: 330,
+												lineNumber: 307,
 												columnNumber: 27
 											}, this), /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("div", { children: [/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("p", {
 												className: "font-display text-2xl text-chocolate font-medium",
 												children: "¡Bienvenida al Círculo YEI!"
 											}, void 0, false, {
 												fileName: _jsxFileName,
-												lineNumber: 334,
+												lineNumber: 311,
 												columnNumber: 29
 											}, this), /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("p", {
 												className: "text-sm text-chocolate/75",
 												children: "Tu código de cortesía está listo para aplicarse:"
 											}, void 0, false, {
 												fileName: _jsxFileName,
-												lineNumber: 337,
+												lineNumber: 314,
 												columnNumber: 29
 											}, this)] }, void 0, true, {
 												fileName: _jsxFileName,
-												lineNumber: 333,
+												lineNumber: 310,
 												columnNumber: 27
 											}, this)]
 										}, void 0, true, {
 											fileName: _jsxFileName,
-											lineNumber: 329,
+											lineNumber: 306,
 											columnNumber: 25
 										}, this), /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("div", {
 											className: "mt-6 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4 notch-frame-sm bg-nude/70 p-5 border border-dashed border-terracota",
@@ -2616,18 +2531,18 @@ function Home() {
 												children: "CÓDIGO DE BIENVENIDA:"
 											}, void 0, false, {
 												fileName: _jsxFileName,
-												lineNumber: 345,
+												lineNumber: 322,
 												columnNumber: 29
 											}, this), /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("p", {
 												className: "font-mono text-3xl font-bold tracking-widest text-chocolate mt-1",
 												children: "YEI15"
 											}, void 0, false, {
 												fileName: _jsxFileName,
-												lineNumber: 348,
+												lineNumber: 325,
 												columnNumber: 29
 											}, this)] }, void 0, true, {
 												fileName: _jsxFileName,
-												lineNumber: 344,
+												lineNumber: 321,
 												columnNumber: 27
 											}, this), /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("button", {
 												type: "button",
@@ -2635,77 +2550,77 @@ function Home() {
 												className: "btn-yei notch-frame-sm bg-chocolate text-marfil hover:bg-chocolate/90 px-7 py-3 text-xs lg:text-sm font-bold cursor-pointer",
 												children: copied ? /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(import_jsx_dev_runtime.Fragment, { children: [/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(Check, { className: "h-4 w-4 text-terracota" }, void 0, false, {
 													fileName: _jsxFileName,
-													lineNumber: 354,
+													lineNumber: 331,
 													columnNumber: 33
 												}, this), /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("span", { children: "¡Copiado!" }, void 0, false, {
 													fileName: _jsxFileName,
-													lineNumber: 355,
+													lineNumber: 332,
 													columnNumber: 33
 												}, this)] }, void 0, true, {
 													fileName: _jsxFileName,
-													lineNumber: 353,
+													lineNumber: 330,
 													columnNumber: 39
 												}, this) : /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(import_jsx_dev_runtime.Fragment, { children: [/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(Copy, { className: "h-4 w-4" }, void 0, false, {
 													fileName: _jsxFileName,
-													lineNumber: 357,
+													lineNumber: 334,
 													columnNumber: 33
 												}, this), /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("span", { children: "Copiar cupón" }, void 0, false, {
 													fileName: _jsxFileName,
-													lineNumber: 358,
+													lineNumber: 335,
 													columnNumber: 33
 												}, this)] }, void 0, true, {
 													fileName: _jsxFileName,
-													lineNumber: 356,
+													lineNumber: 333,
 													columnNumber: 37
 												}, this)
 											}, void 0, false, {
 												fileName: _jsxFileName,
-												lineNumber: 352,
+												lineNumber: 329,
 												columnNumber: 27
 											}, this)]
 										}, void 0, true, {
 											fileName: _jsxFileName,
-											lineNumber: 343,
+											lineNumber: 320,
 											columnNumber: 25
 										}, this)]
 									}, void 0, true, {
 										fileName: _jsxFileName,
-										lineNumber: 328,
+										lineNumber: 305,
 										columnNumber: 32
 									}, this)
 								}, void 0, false, {
 									fileName: _jsxFileName,
-									lineNumber: 309,
+									lineNumber: 286,
 									columnNumber: 19
 								}, this)
 							}, void 0, false, {
 								fileName: _jsxFileName,
-								lineNumber: 308,
+								lineNumber: 285,
 								columnNumber: 17
 							}, this)]
 						}, void 0, true, {
 							fileName: _jsxFileName,
-							lineNumber: 272,
+							lineNumber: 265,
 							columnNumber: 15
 						}, this)
 					}, void 0, false, {
 						fileName: _jsxFileName,
-						lineNumber: 271,
+						lineNumber: 264,
 						columnNumber: 13
 					}, this)
 				}, void 0, false, {
 					fileName: _jsxFileName,
-					lineNumber: 270,
+					lineNumber: 263,
 					columnNumber: 11
 				}, this)
 			}, void 0, false, {
 				fileName: _jsxFileName,
-				lineNumber: 268,
+				lineNumber: 261,
 				columnNumber: 9
 			}, this)
 		}, void 0, false, {
 			fileName: _jsxFileName,
-			lineNumber: 267,
+			lineNumber: 260,
 			columnNumber: 7
 		}, this),
 		/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(ImageLightboxModal, {
@@ -2713,7 +2628,7 @@ function Home() {
 			onClose: () => setExpandedImage(null)
 		}, void 0, false, {
 			fileName: _jsxFileName,
-			lineNumber: 372,
+			lineNumber: 349,
 			columnNumber: 7
 		}, this)
 	] }, void 0, true, {
@@ -2735,19 +2650,19 @@ function EditorialTile({ img, name, slug, price, category, description, ratio, b
 					children: badge
 				}, void 0, false, {
 					fileName: _jsxFileName,
-					lineNumber: 406,
+					lineNumber: 383,
 					columnNumber: 19
 				}, this),
 				/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("div", {
 					className: "absolute top-3.5 right-3.5 z-20 notch-frame-sm bg-marfil/90 backdrop-blur-md p-2 text-chocolate shadow-md transition-transform group-hover:scale-110",
 					children: /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(Maximize2, { className: "h-4 w-4 text-terracota" }, void 0, false, {
 						fileName: _jsxFileName,
-						lineNumber: 412,
+						lineNumber: 389,
 						columnNumber: 11
 					}, this)
 				}, void 0, false, {
 					fileName: _jsxFileName,
-					lineNumber: 411,
+					lineNumber: 388,
 					columnNumber: 9
 				}, this),
 				/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("img", {
@@ -2759,12 +2674,12 @@ function EditorialTile({ img, name, slug, price, category, description, ratio, b
 					className: `${ratio} w-full object-cover transition-all duration-700 ease-out group-hover:scale-[1.04]`
 				}, void 0, false, {
 					fileName: _jsxFileName,
-					lineNumber: 416,
+					lineNumber: 393,
 					columnNumber: 9
 				}, this),
 				/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("div", { className: "absolute inset-0 bg-gradient-to-t from-chocolate/90 via-chocolate/30 to-transparent opacity-80 sm:opacity-0 transition-opacity duration-500 sm:group-hover:opacity-100" }, void 0, false, {
 					fileName: _jsxFileName,
-					lineNumber: 419,
+					lineNumber: 396,
 					columnNumber: 9
 				}, this),
 				/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("div", {
@@ -2775,7 +2690,7 @@ function EditorialTile({ img, name, slug, price, category, description, ratio, b
 							children: category
 						}, void 0, false, {
 							fileName: _jsxFileName,
-							lineNumber: 423,
+							lineNumber: 400,
 							columnNumber: 24
 						}, this),
 						/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("p", {
@@ -2783,7 +2698,7 @@ function EditorialTile({ img, name, slug, price, category, description, ratio, b
 							children: name
 						}, void 0, false, {
 							fileName: _jsxFileName,
-							lineNumber: 426,
+							lineNumber: 403,
 							columnNumber: 11
 						}, this),
 						price && /* @__PURE__ */ (void 0)("span", {
@@ -2791,7 +2706,7 @@ function EditorialTile({ img, name, slug, price, category, description, ratio, b
 							children: price
 						}, void 0, false, {
 							fileName: _jsxFileName,
-							lineNumber: 429,
+							lineNumber: 406,
 							columnNumber: 21
 						}, this),
 						/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("div", {
@@ -2800,16 +2715,16 @@ function EditorialTile({ img, name, slug, price, category, description, ratio, b
 								className: "label-xs inline-flex items-center gap-1.5 text-terracota text-xs tracking-widest font-bold",
 								children: [/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(Eye, { className: "h-3.5 w-3.5" }, void 0, false, {
 									fileName: _jsxFileName,
-									lineNumber: 435,
+									lineNumber: 412,
 									columnNumber: 15
 								}, this), /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("span", { children: "Tocar para expandir" }, void 0, false, {
 									fileName: _jsxFileName,
-									lineNumber: 436,
+									lineNumber: 413,
 									columnNumber: 15
 								}, this)]
 							}, void 0, true, {
 								fileName: _jsxFileName,
-								lineNumber: 434,
+								lineNumber: 411,
 								columnNumber: 13
 							}, this), /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(Link, {
 								to: "/producto/$slug",
@@ -2819,29 +2734,29 @@ function EditorialTile({ img, name, slug, price, category, description, ratio, b
 								children: "Ver ficha"
 							}, void 0, false, {
 								fileName: _jsxFileName,
-								lineNumber: 438,
+								lineNumber: 415,
 								columnNumber: 13
 							}, this)]
 						}, void 0, true, {
 							fileName: _jsxFileName,
-							lineNumber: 433,
+							lineNumber: 410,
 							columnNumber: 11
 						}, this)
 					]
 				}, void 0, true, {
 					fileName: _jsxFileName,
-					lineNumber: 422,
+					lineNumber: 399,
 					columnNumber: 9
 				}, this)
 			]
 		}, void 0, true, {
 			fileName: _jsxFileName,
-			lineNumber: 404,
+			lineNumber: 381,
 			columnNumber: 7
 		}, this)
 	}, void 0, false, {
 		fileName: _jsxFileName,
-		lineNumber: 403,
+		lineNumber: 380,
 		columnNumber: 10
 	}, this);
 }
@@ -2855,7 +2770,7 @@ function ImageLightboxModal({ item, onClose }) {
 		"aria-hidden": "true"
 	}, void 0, false, {
 		fileName: _jsxFileName,
-		lineNumber: 458,
+		lineNumber: 435,
 		columnNumber: 11
 	}, this), /* @__PURE__ */ (void 0)("div", {
 		className: "fixed inset-0 z-[110] flex items-center justify-center p-3 sm:p-6 lg:p-8 pointer-events-none",
@@ -2891,19 +2806,19 @@ function ImageLightboxModal({ item, onClose }) {
 					className: "flex items-center gap-2",
 					children: [/* @__PURE__ */ (void 0)("span", { className: "h-2 w-2 rotate-45 bg-terracota" }, void 0, false, {
 						fileName: _jsxFileName,
-						lineNumber: 487,
+						lineNumber: 464,
 						columnNumber: 19
 					}, this), /* @__PURE__ */ (void 0)("span", {
 						className: "font-mono text-xs tracking-widest text-chocolate font-bold uppercase",
 						children: [item.category, " · YEI COLECCIÓN"]
 					}, void 0, true, {
 						fileName: _jsxFileName,
-						lineNumber: 488,
+						lineNumber: 465,
 						columnNumber: 19
 					}, this)]
 				}, void 0, true, {
 					fileName: _jsxFileName,
-					lineNumber: 486,
+					lineNumber: 463,
 					columnNumber: 17
 				}, this), /* @__PURE__ */ (void 0)("button", {
 					type: "button",
@@ -2912,17 +2827,17 @@ function ImageLightboxModal({ item, onClose }) {
 					className: "grid h-9 w-9 place-items-center notch-frame-sm bg-chocolate/10 text-chocolate hover:bg-chocolate hover:text-marfil transition-colors cursor-pointer",
 					children: /* @__PURE__ */ (void 0)(X, { className: "h-5 w-5" }, void 0, false, {
 						fileName: _jsxFileName,
-						lineNumber: 493,
+						lineNumber: 470,
 						columnNumber: 19
 					}, this)
 				}, void 0, false, {
 					fileName: _jsxFileName,
-					lineNumber: 492,
+					lineNumber: 469,
 					columnNumber: 17
 				}, this)]
 			}, void 0, true, {
 				fileName: _jsxFileName,
-				lineNumber: 485,
+				lineNumber: 462,
 				columnNumber: 15
 			}, this), /* @__PURE__ */ (void 0)("div", {
 				className: "grid lg:grid-cols-12 gap-6 p-4 sm:p-8 items-center",
@@ -2938,22 +2853,22 @@ function ImageLightboxModal({ item, onClose }) {
 								className: "w-full max-h-[65vh] object-cover sm:object-contain object-center"
 							}, void 0, false, {
 								fileName: _jsxFileName,
-								lineNumber: 503,
+								lineNumber: 480,
 								columnNumber: 23
 							}, this)
 						}, void 0, false, {
 							fileName: _jsxFileName,
-							lineNumber: 502,
+							lineNumber: 479,
 							columnNumber: 21
 						}, this)
 					}, void 0, false, {
 						fileName: _jsxFileName,
-						lineNumber: 501,
+						lineNumber: 478,
 						columnNumber: 19
 					}, this)
 				}, void 0, false, {
 					fileName: _jsxFileName,
-					lineNumber: 500,
+					lineNumber: 477,
 					columnNumber: 17
 				}, this), /* @__PURE__ */ (void 0)("div", {
 					className: "lg:col-span-5 flex flex-col justify-between h-full",
@@ -2963,7 +2878,7 @@ function ImageLightboxModal({ item, onClose }) {
 							children: "✦ ALTA COSTURA YEI ✦"
 						}, void 0, false, {
 							fileName: _jsxFileName,
-							lineNumber: 511,
+							lineNumber: 488,
 							columnNumber: 21
 						}, this),
 						/* @__PURE__ */ (void 0)("h3", {
@@ -2971,7 +2886,7 @@ function ImageLightboxModal({ item, onClose }) {
 							children: item.name
 						}, void 0, false, {
 							fileName: _jsxFileName,
-							lineNumber: 514,
+							lineNumber: 491,
 							columnNumber: 21
 						}, this),
 						/* @__PURE__ */ (void 0)("p", {
@@ -2979,7 +2894,7 @@ function ImageLightboxModal({ item, onClose }) {
 							children: item.description
 						}, void 0, false, {
 							fileName: _jsxFileName,
-							lineNumber: 517,
+							lineNumber: 494,
 							columnNumber: 21
 						}, this),
 						/* @__PURE__ */ (void 0)("div", {
@@ -2989,68 +2904,68 @@ function ImageLightboxModal({ item, onClose }) {
 									className: "flex justify-between",
 									children: [/* @__PURE__ */ (void 0)("span", { children: "✦ DISPONIBILIDAD:" }, void 0, false, {
 										fileName: _jsxFileName,
-										lineNumber: 524,
+										lineNumber: 501,
 										columnNumber: 25
 									}, this), /* @__PURE__ */ (void 0)("span", {
 										className: "font-bold text-chocolate",
 										children: "Serie Limitada"
 									}, void 0, false, {
 										fileName: _jsxFileName,
-										lineNumber: 525,
+										lineNumber: 502,
 										columnNumber: 25
 									}, this)]
 								}, void 0, true, {
 									fileName: _jsxFileName,
-									lineNumber: 523,
+									lineNumber: 500,
 									columnNumber: 23
 								}, this),
 								/* @__PURE__ */ (void 0)("div", {
 									className: "flex justify-between",
 									children: [/* @__PURE__ */ (void 0)("span", { children: "✦ TALLAS:" }, void 0, false, {
 										fileName: _jsxFileName,
-										lineNumber: 530,
+										lineNumber: 507,
 										columnNumber: 25
 									}, this), /* @__PURE__ */ (void 0)("span", {
 										className: "font-bold text-chocolate",
 										children: "XS · S · M · L"
 									}, void 0, false, {
 										fileName: _jsxFileName,
-										lineNumber: 531,
+										lineNumber: 508,
 										columnNumber: 25
 									}, this)]
 								}, void 0, true, {
 									fileName: _jsxFileName,
-									lineNumber: 529,
+									lineNumber: 506,
 									columnNumber: 23
 								}, this),
 								/* @__PURE__ */ (void 0)("div", {
 									className: "flex justify-between",
 									children: [/* @__PURE__ */ (void 0)("span", { children: "✦ ENVÍO:" }, void 0, false, {
 										fileName: _jsxFileName,
-										lineNumber: 536,
+										lineNumber: 513,
 										columnNumber: 25
 									}, this), /* @__PURE__ */ (void 0)("span", {
 										className: "font-bold text-terracota",
 										children: "Gratuito a todo el país"
 									}, void 0, false, {
 										fileName: _jsxFileName,
-										lineNumber: 537,
+										lineNumber: 514,
 										columnNumber: 25
 									}, this)]
 								}, void 0, true, {
 									fileName: _jsxFileName,
-									lineNumber: 535,
+									lineNumber: 512,
 									columnNumber: 23
 								}, this)
 							]
 						}, void 0, true, {
 							fileName: _jsxFileName,
-							lineNumber: 522,
+							lineNumber: 499,
 							columnNumber: 21
 						}, this)
 					] }, void 0, true, {
 						fileName: _jsxFileName,
-						lineNumber: 510,
+						lineNumber: 487,
 						columnNumber: 19
 					}, this), /* @__PURE__ */ (void 0)("div", {
 						className: "mt-8 flex flex-col sm:flex-row gap-3.5",
@@ -3061,49 +2976,49 @@ function ImageLightboxModal({ item, onClose }) {
 							className: "btn-yei notch-frame-sm bg-chocolate text-marfil hover:bg-chocolate/90 flex-1 py-4 text-xs font-bold tracking-widest text-center justify-center cursor-pointer shadow-md",
 							children: [/* @__PURE__ */ (void 0)(ShoppingBag, { className: "h-4 w-4 text-terracota" }, void 0, false, {
 								fileName: _jsxFileName,
-								lineNumber: 549,
+								lineNumber: 526,
 								columnNumber: 23
 							}, this), /* @__PURE__ */ (void 0)("span", { children: "Ver Ficha y Comprar" }, void 0, false, {
 								fileName: _jsxFileName,
-								lineNumber: 550,
+								lineNumber: 527,
 								columnNumber: 23
 							}, this)]
 						}, void 0, true, {
 							fileName: _jsxFileName,
-							lineNumber: 546,
+							lineNumber: 523,
 							columnNumber: 21
 						}, this)
 					}, void 0, false, {
 						fileName: _jsxFileName,
-						lineNumber: 545,
+						lineNumber: 522,
 						columnNumber: 19
 					}, this)]
 				}, void 0, true, {
 					fileName: _jsxFileName,
-					lineNumber: 509,
+					lineNumber: 486,
 					columnNumber: 17
 				}, this)]
 			}, void 0, true, {
 				fileName: _jsxFileName,
-				lineNumber: 498,
+				lineNumber: 475,
 				columnNumber: 15
 			}, this)]
 		}, void 0, true, {
 			fileName: _jsxFileName,
-			lineNumber: 468,
+			lineNumber: 445,
 			columnNumber: 13
 		}, this)
 	}, void 0, false, {
 		fileName: _jsxFileName,
-		lineNumber: 467,
+		lineNumber: 444,
 		columnNumber: 11
 	}, this)] }, void 0, true, {
 		fileName: _jsxFileName,
-		lineNumber: 456,
+		lineNumber: 433,
 		columnNumber: 16
 	}, this) }, void 0, false, {
 		fileName: _jsxFileName,
-		lineNumber: 455,
+		lineNumber: 432,
 		columnNumber: 10
 	}, this);
 }

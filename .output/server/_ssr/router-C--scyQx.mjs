@@ -6,12 +6,12 @@ import { t as motion } from "../_libs/motion.mjs";
 import { n as formatPrice, o as useCart, t as CartProvider } from "./products-DoMR34Ps.mjs";
 import { _ as useRouter, c as HeadContent, d as createRouter, f as Outlet, g as Link, h as createRootRouteWithContext, l as useLocation, m as createFileRoute, p as lazyRouteComponent, s as Scripts } from "../_libs/@tanstack/react-router+[...].mjs";
 import { t as Route$4 } from "./producto._slug-BbukpFfN.mjs";
-import { i as Trash2, o as Sparkles, s as ShoppingBag, t as X, y as ChevronDown } from "../_libs/lucide-react.mjs";
+import { a as Sparkles, i as Trash2, o as ShoppingBag, t as X, v as ChevronDown } from "../_libs/lucide-react.mjs";
 import { t as QueryClient } from "../_libs/tanstack__query-core.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/router-BG_QjtAA.js
+//#region node_modules/.nitro/vite/services/ssr/assets/router-C--scyQx.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_dev_runtime = require_jsx_dev_runtime();
-var styles_default = "/assets/styles-B0SvU9Bc.css";
+var styles_default = "/assets/styles-CNlnzivF.css";
 function reportLovableError(error, context = {}) {
 	if (typeof window === "undefined") return;
 	window.__lovableEvents?.captureException?.(error, {
@@ -1285,7 +1285,7 @@ function RootComponent() {
 		columnNumber: 5
 	}, this);
 }
-var $$splitComponentImporter$2 = () => import("./routes-xe50nQOp.mjs");
+var $$splitComponentImporter$2 = () => import("./routes-DUkFtEHD.mjs");
 var Route$2 = createFileRoute("/")({
 	head: () => ({
 		meta: [

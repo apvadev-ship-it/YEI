@@ -19,9 +19,9 @@ export type Product = {
 export const products: Product[] = [
   {
     slug: "vestido-satin-eterno",
-    name: "Nala negro",
+    name: "Besties negro",
     category: "Vestidos",
-    price: 389000,
+    price: 140000,
     images: [
       "https://cdn.builder.io/api/v1/image/assets%2Fd593854069c14b2bb2cc8227c9adc563%2F8144cff4382c4b919f879a081bcda7f7",
       "https://cdn.builder.io/api/v1/image/assets%2Fd593854069c14b2bb2cc8227c9adc563%2F044c6240a1f84213b55d7ae91f4e6fde",

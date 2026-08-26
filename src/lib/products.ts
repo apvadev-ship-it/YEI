@@ -73,9 +73,9 @@ export const products: Product[] = [
   },
   {
     slug: "camisa-seda-marfil",
-    name: "Camisa Seda Marfil",
+    name: "Nala negro",
     category: "Tops",
-    price: 229000,
+    price: 120000,
     images: [
       "https://cdn.builder.io/api/v1/image/assets%2Fd593854069c14b2bb2cc8227c9adc563%2Ffda4d2ea1ec14fcf869a672d641d7312",
       "https://cdn.builder.io/api/v1/image/assets%2Fd593854069c14b2bb2cc8227c9adc563%2F37d99a14b43d4a969f449943b0c7b836",

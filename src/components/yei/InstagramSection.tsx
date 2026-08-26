@@ -5,7 +5,6 @@ import {
   Pause,
   Volume2,
   VolumeX,
-  Sparkles,
   ArrowRight,
   Film,
   Instagram,
@@ -209,13 +208,6 @@ export function InstagramSection() {
           {/* HEADER Y GRILLA UNIFICADOS EN UN SOLO BLOQUE COHESIVO */}
           <div className="mx-auto max-w-4xl text-center mb-10 sm:mb-14">
             <Reveal>
-              <div className="inline-flex items-center gap-2 notch-frame-sm bg-chocolate/10 px-5 py-2 text-terracota">
-                <Instagram className="h-4 w-4" />
-                <span className="eyebrow text-xs tracking-[0.3em] font-bold">
-                  ✦ COMUNIDAD OFICIAL ✦
-                </span>
-              </div>
-
               <h2 className="mt-4 font-display text-4xl leading-[0.95] text-chocolate md:text-5xl lg:text-7xl xl:text-8xl font-medium">
                 Instagram{" "}
                 <span className="italic text-terracota font-normal block sm:inline mt-1 sm:mt-0">

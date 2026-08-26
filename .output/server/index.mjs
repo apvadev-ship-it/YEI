@@ -16,124 +16,124 @@ globalThis.__nitro_vite_envs__ = services;
 //#endregion
 //#region #nitro/virtual/public-assets-data
 var public_assets_data_default = {
-	"/assets/Marquee-BD_ZTw4l.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"4e0-fh0Yg/kd/B6HHFfGxyBMHjHYdRQ\"",
-		"mtime": "2026-08-26T12:49:29.680Z",
-		"size": 1248,
-		"path": "../public/assets/Marquee-BD_ZTw4l.js"
-	},
 	"/robots.txt": {
 		"type": "text/plain; charset=utf-8",
 		"etag": "\"a0-CKGXSIe7TSsqDTmGm/nY1t/o5d0\"",
-		"mtime": "2026-08-26T12:49:30.591Z",
+		"mtime": "2026-08-26T12:54:39.450Z",
 		"size": 160,
 		"path": "../public/robots.txt"
-	},
-	"/assets/arrow-right-DhTNN-bd.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"9a-7qkXTti/v/HHH4F6Xvqb+wEVM5s\"",
-		"mtime": "2026-08-26T12:49:29.681Z",
-		"size": 154,
-		"path": "../public/assets/arrow-right-DhTNN-bd.js"
-	},
-	"/assets/historia-Dokf5tbo.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"d30-w+BwR8B+CuEBzx1lkhAmgKc/zMk\"",
-		"mtime": "2026-08-26T12:49:29.681Z",
-		"size": 3376,
-		"path": "../public/assets/historia-Dokf5tbo.js"
-	},
-	"/assets/ProductCard-D4QRSqgp.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"13ed-2WiFET+ApCZUCmeTvy6P/0kgH6g\"",
-		"mtime": "2026-08-26T12:49:29.680Z",
-		"size": 5101,
-		"path": "../public/assets/ProductCard-D4QRSqgp.js"
 	},
 	"/assets/Reveal-BZTXJb9P.js": {
 		"type": "text/javascript; charset=utf-8",
 		"etag": "\"1b9-DVlxV0PriHDeqT+4OeXZOqjmMAo\"",
-		"mtime": "2026-08-26T12:49:29.681Z",
+		"mtime": "2026-08-26T12:54:38.543Z",
 		"size": 441,
 		"path": "../public/assets/Reveal-BZTXJb9P.js"
 	},
-	"/assets/look-1-wefnn_7m.js": {
+	"/assets/ProductCard-v6woxxfc.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"33-9VjV0DI7yN0QyxSL+Wu04bEuhB0\"",
-		"mtime": "2026-08-26T12:49:29.681Z",
-		"size": 51,
-		"path": "../public/assets/look-1-wefnn_7m.js"
+		"etag": "\"13ed-22Rlb6omPT1ZKtRxmgX8eX72aPY\"",
+		"mtime": "2026-08-26T12:54:38.543Z",
+		"size": 5101,
+		"path": "../public/assets/ProductCard-v6woxxfc.js"
 	},
-	"/assets/producto._slug-jfandRck.js": {
+	"/assets/arrow-right-BobGgYGn.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"1f00-NU+/GNH8w89O2uVriDqyxyIp+9g\"",
-		"mtime": "2026-08-26T12:49:29.681Z",
-		"size": 7936,
-		"path": "../public/assets/producto._slug-jfandRck.js"
+		"etag": "\"9a-X50pt38/BU/Qo2Iz7j2hl/Kl9pg\"",
+		"mtime": "2026-08-26T12:54:38.543Z",
+		"size": 154,
+		"path": "../public/assets/arrow-right-BobGgYGn.js"
 	},
 	"/favicon.ico": {
 		"type": "image/vnd.microsoft.icon",
 		"etag": "\"4203e-4RokKbj7O5/2Ja+lwBP4YzGyGe4\"",
-		"mtime": "2026-08-26T12:49:30.592Z",
+		"mtime": "2026-08-26T12:54:39.451Z",
 		"size": 270398,
 		"path": "../public/favicon.ico"
+	},
+	"/assets/historia-Dokf5tbo.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"d30-w+BwR8B+CuEBzx1lkhAmgKc/zMk\"",
+		"mtime": "2026-08-26T12:54:38.543Z",
+		"size": 3376,
+		"path": "../public/assets/historia-Dokf5tbo.js"
+	},
+	"/assets/Marquee-BD_ZTw4l.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"4e0-fh0Yg/kd/B6HHFfGxyBMHjHYdRQ\"",
+		"mtime": "2026-08-26T12:54:38.543Z",
+		"size": 1248,
+		"path": "../public/assets/Marquee-BD_ZTw4l.js"
 	},
 	"/assets/look-1-BtzlJXQk.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"ae36-7kVf/2BeEcKgAW9Y6AbwAFLHE6I\"",
-		"mtime": "2026-08-26T12:49:29.681Z",
+		"mtime": "2026-08-26T12:54:38.544Z",
 		"size": 44598,
 		"path": "../public/assets/look-1-BtzlJXQk.jpg"
+	},
+	"/assets/look-1-wefnn_7m.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"33-9VjV0DI7yN0QyxSL+Wu04bEuhB0\"",
+		"mtime": "2026-08-26T12:54:38.543Z",
+		"size": 51,
+		"path": "../public/assets/look-1-wefnn_7m.js"
 	},
 	"/assets/look-4-DfRd_Vjj.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"ea64-/2UdH3O+SLldYtFo54HL79iwxyE\"",
-		"mtime": "2026-08-26T12:49:29.681Z",
+		"mtime": "2026-08-26T12:54:38.544Z",
 		"size": 60004,
 		"path": "../public/assets/look-4-DfRd_Vjj.jpg"
 	},
-	"/assets/routes-B0NGI7Bo.js": {
+	"/assets/producto._slug-CiKyFzCt.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"15f6f-hEob0veq6k1hsqYcoLrRaDuAagw\"",
-		"mtime": "2026-08-26T12:49:29.681Z",
-		"size": 89967,
-		"path": "../public/assets/routes-B0NGI7Bo.js"
+		"etag": "\"1f00-6Ii+54rfTnRrpW3RuiFyaPrCcnQ\"",
+		"mtime": "2026-08-26T12:54:38.544Z",
+		"size": 7936,
+		"path": "../public/assets/producto._slug-CiKyFzCt.js"
 	},
 	"/assets/story-1XO2BOHY.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"fdbb-uytaKJIqyAwAbAMf8+S6zt4rRR4\"",
-		"mtime": "2026-08-26T12:49:29.681Z",
+		"mtime": "2026-08-26T12:54:38.544Z",
 		"size": 64955,
 		"path": "../public/assets/story-1XO2BOHY.jpg"
+	},
+	"/assets/routes-DQ6s71mL.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"15f39-UYs609EFfoKr4yt/8XIVn95s5Go\"",
+		"mtime": "2026-08-26T12:54:38.544Z",
+		"size": 89913,
+		"path": "../public/assets/routes-DQ6s71mL.js"
 	},
 	"/assets/react-DOnn4PxY.js": {
 		"type": "text/javascript; charset=utf-8",
 		"etag": "\"25b96-Ds3ZhyCp0uMPDC5nfmrbgZpgejc\"",
-		"mtime": "2026-08-26T12:49:29.681Z",
+		"mtime": "2026-08-26T12:54:38.544Z",
 		"size": 154518,
 		"path": "../public/assets/react-DOnn4PxY.js"
 	},
-	"/assets/tienda-CwJlv36V.js": {
+	"/assets/tienda-B9_RuFRs.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"822-M2hXG02jyaauoVnZankzkoUifis\"",
-		"mtime": "2026-08-26T12:49:29.681Z",
+		"etag": "\"822-ASOLpzJ/hWIbCBPxJLHiAcwFvus\"",
+		"mtime": "2026-08-26T12:54:38.544Z",
 		"size": 2082,
-		"path": "../public/assets/tienda-CwJlv36V.js"
+		"path": "../public/assets/tienda-B9_RuFRs.js"
 	},
 	"/assets/styles-B-R8VyAu.css": {
 		"type": "text/css; charset=utf-8",
 		"etag": "\"1c114-vylzxSJbMCk+P4schWbX8CTuHGo\"",
-		"mtime": "2026-08-26T12:49:29.681Z",
+		"mtime": "2026-08-26T12:54:38.544Z",
 		"size": 114964,
 		"path": "../public/assets/styles-B-R8VyAu.css"
 	},
-	"/assets/index-OksGTVPi.js": {
+	"/assets/index-DqeDQGrc.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"8b8fd-aEhLnpzobWjBeawVC5AFXNPXz3s\"",
-		"mtime": "2026-08-26T12:49:29.680Z",
-		"size": 571645,
-		"path": "../public/assets/index-OksGTVPi.js"
+		"etag": "\"8b8f2-B/WFqrD4kSDfUbcEWS1DXRftE7k\"",
+		"mtime": "2026-08-26T12:54:38.543Z",
+		"size": 571634,
+		"path": "../public/assets/index-DqeDQGrc.js"
 	}
 };
 //#endregion

@@ -1,7 +1,7 @@
 import { n as __toESM } from "../_runtime.mjs";
 import { t as require_jsx_dev_runtime } from "../_libs/react.mjs";
 import { n as require_react } from "../_libs/react+tanstack__react-query.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/products-Ceh5nIT1.js
+//#region node_modules/.nitro/vite/services/ssr/assets/products-uK0D2UAj.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_dev_runtime = require_jsx_dev_runtime();
 var _jsxFileName = "/root/app/code/src/lib/cart.tsx";
@@ -55,7 +55,7 @@ function useCart() {
 var products = [
 	{
 		slug: "vestido-satin-eterno",
-		name: "Vestido Satín Eterno",
+		name: "Nala negro",
 		category: "Vestidos",
 		price: 389e3,
 		images: ["https://cdn.builder.io/api/v1/image/assets%2Fd593854069c14b2bb2cc8227c9adc563%2F8144cff4382c4b919f879a081bcda7f7", "https://cdn.builder.io/api/v1/image/assets%2Fd593854069c14b2bb2cc8227c9adc563%2F044c6240a1f84213b55d7ae91f4e6fde"],

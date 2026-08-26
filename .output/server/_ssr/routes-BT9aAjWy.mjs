@@ -5,13 +5,13 @@ import { t as require_jsx_dev_runtime } from "../_libs/react.mjs";
 import { n as require_react } from "../_libs/react+tanstack__react-query.mjs";
 import { t as motion$1 } from "../_libs/motion.mjs";
 import { t as Reveal } from "./Reveal-Bqu7TVky.mjs";
-import { a as products, i as heroImage } from "./products-Ceh5nIT1.mjs";
+import { a as products, i as heroImage } from "./products-uK0D2UAj.mjs";
 import { g as Link } from "../_libs/@tanstack/react-router+[...].mjs";
 import { _ as ChevronRight, a as Tag, b as Check, c as Play, d as Maximize2, f as Instagram, g as Copy, h as ExternalLink, l as Pause, m as Eye, n as VolumeX, o as Sparkles, p as Heart, r as Volume2, s as ShoppingBag, t as X, u as MessageCircle, v as ChevronLeft, x as ArrowRight } from "../_libs/lucide-react.mjs";
-import { t as ProductCard } from "./ProductCard-DDECvQps.mjs";
+import { t as ProductCard } from "./ProductCard-Cwz0ZYMR.mjs";
 import { t as Marquee } from "./Marquee-CqDuBXM9.mjs";
 import { t as createClient } from "../_libs/supabase__supabase-js.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/routes-h5uUc0c4.js
+//#region node_modules/.nitro/vite/services/ssr/assets/routes-BT9aAjWy.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_dev_runtime = require_jsx_dev_runtime();
 var supabaseUrl = "";
@@ -2032,9 +2032,9 @@ function Home() {
 							className: "grid gap-6 sm:gap-8",
 							children: [/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(EditorialTile, {
 								img: look1,
-								name: "Vestido Satín Eterno",
+								name: "Nala",
 								slug: "vestido-satin-eterno",
-								price: "$380.000 COP",
+								price: "$120.000 COP",
 								category: "Vestido de Noche",
 								description: "Confeccionado en satín de alto gramaje con caída líquida y escote geométrico.",
 								ratio: "aspect-[3/4.2] sm:aspect-[3/4.4]",
@@ -2042,9 +2042,9 @@ function Home() {
 								tilt: "left",
 								onExpand: () => setExpandedImage({
 									img: look1,
-									name: "Vestido Satín Eterno",
+									name: "Nala",
 									slug: "vestido-satin-eterno",
-									price: "$380.000 COP",
+									price: "$120.000 COP",
 									category: "Vestido de Noche",
 									description: "Confeccionado en satín de alto gramaje con caída líquida y escote geométrico. Silueta ajustada al bies."
 								})
@@ -2158,9 +2158,9 @@ function Home() {
 								columnNumber: 15
 							}, this), /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(EditorialTile, {
 								img: look5,
-								name: "Vestido Noche Tinta",
+								name: "Nala Rosa",
 								slug: "vestido-noche-tinta",
-								price: "$390.000 COP",
+								price: "$120.000 COP",
 								category: "Alta Noche",
 								description: "Vestido midi en color tinta profunda con espalda descubierta y drapeado artesanal.",
 								ratio: "aspect-[3/4.2] sm:aspect-[3/4.4]",
@@ -2169,9 +2169,9 @@ function Home() {
 								tilt: "right",
 								onExpand: () => setExpandedImage({
 									img: look5,
-									name: "Vestido Noche Tinta",
+									name: "Nala Rosa",
 									slug: "vestido-noche-tinta",
-									price: "$390.000 COP",
+									price: "$120.000 COP",
 									category: "Alta Noche",
 									description: "Vestido midi en color tinta profunda con espalda descubierta y drapeado artesanal."
 								})

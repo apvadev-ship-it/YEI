@@ -41,7 +41,7 @@ interface ExpandedImage {
   img: string;
   name: string;
   slug: string;
-  price: string;
+  price?: string;
   category: string;
   description: string;
 }
@@ -235,9 +235,8 @@ function Home() {
             <div className="grid gap-6 sm:gap-8 lg:-translate-y-2">
               <EditorialTile
                 img={look2}
-                name="Top Tejido Terracota"
+                name="Piezas unicas"
                 slug="top-tejido-terracota"
-                price="$220.000 COP"
                 category="Prenda de Punto"
                 description="Tejido fino en punto Milano en color terracota de textura envolvente y diseño de autor."
                 ratio="aspect-[3/4.4] sm:aspect-[3/4.6]"
@@ -247,9 +246,8 @@ function Home() {
                 onExpand={() =>
                   setExpandedImage({
                     img: look2,
-                    name: "Top Tejido Terracota",
+                    name: "Piezas unicas",
                     slug: "top-tejido-terracota",
-                    price: "$220.000 COP",
                     category: "Prenda de Punto",
                     description:
                       "Tejido fino en punto Milano en color terracota de textura envolvente y diseño de autor.",
@@ -258,7 +256,7 @@ function Home() {
               />
               <EditorialTile
                 img={story}
-                name="Drapeado Atelier Terracota"
+                name="Piezas unicas"
                 slug="top-tejido-terracota"
                 price="$310.000 COP"
                 category="Detalle de Confección"
@@ -270,7 +268,7 @@ function Home() {
                 onExpand={() =>
                   setExpandedImage({
                     img: story,
-                    name: "Drapeado Atelier Terracota",
+                    name: "Piezas unicas",
                     slug: "top-tejido-terracota",
                     price: "$310.000 COP",
                     category: "Detalle de Confección",
@@ -744,10 +742,6 @@ function ImageLightboxModal({
                     <h3 className="mt-2 font-display text-3xl sm:text-4xl lg:text-5xl font-medium text-chocolate leading-tight">
                       {item.name}
                     </h3>
-                    <p className="mt-3 font-mono text-xl sm:text-2xl font-bold text-terracota">
-                      {item.price}
-                    </p>
-
                     <p className="mt-5 text-sm sm:text-base text-chocolate/85 font-light leading-relaxed">
                       {item.description}
                     </p>

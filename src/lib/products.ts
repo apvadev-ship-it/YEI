@@ -91,9 +91,9 @@ export const products: Product[] = [
   },
   {
     slug: "vestido-noche-tinta",
-    name: "Vestido Noche Tinta",
+    name: "Madrileño rosa",
     category: "Vestidos",
-    price: 419000,
+    price: 150000,
     images: [
       "https://cdn.builder.io/api/v1/image/assets%2Fd593854069c14b2bb2cc8227c9adc563%2F17c8553838664916a71146ec888c3612",
       "https://cdn.builder.io/api/v1/image/assets%2Fd593854069c14b2bb2cc8227c9adc563%2F7e0677a2a07347f299b57ecf142f0d67",

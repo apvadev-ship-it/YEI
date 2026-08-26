@@ -37,9 +37,9 @@ export const products: Product[] = [
   },
   {
     slug: "top-tejido-terracota",
-    name: "Top Tejido Terracota",
+    name: "Confy negro",
     category: "Tops",
-    price: 179000,
+    price: 170000,
     images: [
       "https://cdn.builder.io/api/v1/image/assets%2Fd593854069c14b2bb2cc8227c9adc563%2Fb11348411e2c4d1b9a7aa9020eacd481",
       "https://cdn.builder.io/api/v1/image/assets%2Fd593854069c14b2bb2cc8227c9adc563%2Fe89a723bf4df4b8d9f86470de4d2e9e1",

@@ -8,7 +8,7 @@ import { _ as useRouter, c as HeadContent, d as createRouter, f as Outlet, g as 
 import { t as Route$4 } from "./producto._slug-BbukpFfN.mjs";
 import { i as Trash2, o as Sparkles, s as ShoppingBag, t as X, y as ChevronDown } from "../_libs/lucide-react.mjs";
 import { t as QueryClient } from "../_libs/tanstack__query-core.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/router-RWoh8p5d.js
+//#region node_modules/.nitro/vite/services/ssr/assets/router-B_nSJF3Q.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_dev_runtime = require_jsx_dev_runtime();
 var styles_default = "/assets/styles-B0SvU9Bc.css";
@@ -1285,7 +1285,7 @@ function RootComponent() {
 		columnNumber: 5
 	}, this);
 }
-var $$splitComponentImporter$2 = () => import("./routes-BEjc78Og.mjs");
+var $$splitComponentImporter$2 = () => import("./routes-4A9A_WEn.mjs");
 var Route$2 = createFileRoute("/")({
 	head: () => ({
 		meta: [

@@ -11,7 +11,7 @@ import { _ as ChevronRight, a as Tag, b as Check, c as Play, d as Maximize2, f a
 import { t as ProductCard } from "./ProductCard-JBRiAq2A.mjs";
 import { t as Marquee } from "./Marquee-CqDuBXM9.mjs";
 import { t as createClient } from "../_libs/supabase__supabase-js.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/routes-BEjc78Og.js
+//#region node_modules/.nitro/vite/services/ssr/assets/routes-4A9A_WEn.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_dev_runtime = require_jsx_dev_runtime();
 var supabaseUrl = "";
@@ -2104,7 +2104,7 @@ function Home() {
 								columnNumber: 15
 							}, this), /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(EditorialTile, {
 								img: story,
-								name: "Drapeado Atelier Terracota",
+								name: "Piezas unicas",
 								slug: "top-tejido-terracota",
 								price: "$310.000 COP",
 								category: "Detalle de Confección",
@@ -2115,7 +2115,7 @@ function Home() {
 								isCenter: true,
 								onExpand: () => setExpandedImage({
 									img: story,
-									name: "Drapeado Atelier Terracota",
+									name: "Piezas unicas",
 									slug: "top-tejido-terracota",
 									price: "$310.000 COP",
 									category: "Detalle de Confección",

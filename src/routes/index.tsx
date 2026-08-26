@@ -258,7 +258,6 @@ function Home() {
                 img={story}
                 name="Piezas unicas"
                 slug="top-tejido-terracota"
-                price="$310.000 COP"
                 category="Detalle de Confección"
                 description="Acabados a mano en satín pesado y costuras anatómicas pulidas al milímetro."
                 ratio="aspect-[3/4.4] sm:aspect-[3/4.6]"
@@ -270,7 +269,6 @@ function Home() {
                     img: story,
                     name: "Piezas unicas",
                     slug: "top-tejido-terracota",
-                    price: "$310.000 COP",
                     category: "Detalle de Confección",
                     description:
                       "Acabados a mano en satín pesado y costuras anatómicas pulidas al milímetro.",

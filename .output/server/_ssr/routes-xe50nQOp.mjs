@@ -11,7 +11,7 @@ import { _ as ChevronRight, a as Tag, b as Check, c as Play, d as Maximize2, f a
 import { t as ProductCard } from "./ProductCard-JBRiAq2A.mjs";
 import { t as Marquee } from "./Marquee-CqDuBXM9.mjs";
 import { t as createClient } from "../_libs/supabase__supabase-js.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/routes-4A9A_WEn.js
+//#region node_modules/.nitro/vite/services/ssr/assets/routes-xe50nQOp.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_dev_runtime = require_jsx_dev_runtime();
 var supabaseUrl = "";
@@ -2106,7 +2106,6 @@ function Home() {
 								img: story,
 								name: "Piezas unicas",
 								slug: "top-tejido-terracota",
-								price: "$310.000 COP",
 								category: "Detalle de Confección",
 								description: "Acabados a mano en satín pesado y costuras anatómicas pulidas al milímetro.",
 								ratio: "aspect-[3/4.4] sm:aspect-[3/4.6]",
@@ -2117,7 +2116,6 @@ function Home() {
 									img: story,
 									name: "Piezas unicas",
 									slug: "top-tejido-terracota",
-									price: "$310.000 COP",
 									category: "Detalle de Confección",
 									description: "Acabados a mano en satín pesado y costuras anatómicas pulidas al milímetro."
 								})
@@ -2152,7 +2150,7 @@ function Home() {
 								})
 							}, void 0, false, {
 								fileName: _jsxFileName,
-								lineNumber: 178,
+								lineNumber: 177,
 								columnNumber: 15
 							}, this), /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(EditorialTile, {
 								img: look5,
@@ -2175,12 +2173,12 @@ function Home() {
 								})
 							}, void 0, false, {
 								fileName: _jsxFileName,
-								lineNumber: 186,
+								lineNumber: 185,
 								columnNumber: 15
 							}, this)]
 						}, void 0, true, {
 							fileName: _jsxFileName,
-							lineNumber: 177,
+							lineNumber: 176,
 							columnNumber: 13
 						}, this)
 					]
@@ -2203,12 +2201,12 @@ function Home() {
 			className: "bg-marfil px-5",
 			children: /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(GeometricDivider, { variant: "stepped" }, void 0, false, {
 				fileName: _jsxFileName,
-				lineNumber: 201,
+				lineNumber: 200,
 				columnNumber: 9
 			}, this)
 		}, void 0, false, {
 			fileName: _jsxFileName,
-			lineNumber: 200,
+			lineNumber: 199,
 			columnNumber: 7
 		}, this),
 		/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("section", {
@@ -2223,7 +2221,7 @@ function Home() {
 							children: "✦ Piezas Favoritas ✦"
 						}, void 0, false, {
 							fileName: _jsxFileName,
-							lineNumber: 211,
+							lineNumber: 210,
 							columnNumber: 15
 						}, this), /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("h2", {
 							className: "mt-2 font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl text-chocolate font-medium overflow-hidden",
@@ -2244,16 +2242,16 @@ function Home() {
 								blobPosition: -100
 							}, void 0, false, {
 								fileName: _jsxFileName,
-								lineNumber: 215,
+								lineNumber: 214,
 								columnNumber: 17
 							}, this)
 						}, void 0, false, {
 							fileName: _jsxFileName,
-							lineNumber: 214,
+							lineNumber: 213,
 							columnNumber: 15
 						}, this)] }, void 0, true, {
 							fileName: _jsxFileName,
-							lineNumber: 210,
+							lineNumber: 209,
 							columnNumber: 13
 						}, this), /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("div", {
 							className: "flex gap-3",
@@ -2266,12 +2264,12 @@ function Home() {
 									strokeWidth: 1.6
 								}, void 0, false, {
 									fileName: _jsxFileName,
-									lineNumber: 220,
+									lineNumber: 219,
 									columnNumber: 17
 								}, this)
 							}, void 0, false, {
 								fileName: _jsxFileName,
-								lineNumber: 219,
+								lineNumber: 218,
 								columnNumber: 15
 							}, this), /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("button", {
 								onClick: () => scrollBy(1),
@@ -2282,22 +2280,22 @@ function Home() {
 									strokeWidth: 1.6
 								}, void 0, false, {
 									fileName: _jsxFileName,
-									lineNumber: 223,
+									lineNumber: 222,
 									columnNumber: 17
 								}, this)
 							}, void 0, false, {
 								fileName: _jsxFileName,
-								lineNumber: 222,
+								lineNumber: 221,
 								columnNumber: 15
 							}, this)]
 						}, void 0, true, {
 							fileName: _jsxFileName,
-							lineNumber: 218,
+							lineNumber: 217,
 							columnNumber: 13
 						}, this)]
 					}, void 0, true, {
 						fileName: _jsxFileName,
-						lineNumber: 209,
+						lineNumber: 208,
 						columnNumber: 11
 					}, this),
 					/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("div", {
@@ -2309,22 +2307,22 @@ function Home() {
 								delay: idx * 100,
 								children: /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(ProductCard, { product: p }, void 0, false, {
 									fileName: _jsxFileName,
-									lineNumber: 231,
+									lineNumber: 230,
 									columnNumber: 19
 								}, this)
 							}, void 0, false, {
 								fileName: _jsxFileName,
-								lineNumber: 230,
+								lineNumber: 229,
 								columnNumber: 17
 							}, this)
 						}, p.slug, false, {
 							fileName: _jsxFileName,
-							lineNumber: 229,
+							lineNumber: 228,
 							columnNumber: 39
 						}, this))
 					}, void 0, false, {
 						fileName: _jsxFileName,
-						lineNumber: 228,
+						lineNumber: 227,
 						columnNumber: 11
 					}, this),
 					/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(Reveal, {
@@ -2337,69 +2335,69 @@ function Home() {
 								children: "✦ ¿Quieres ver más? ✦"
 							}, void 0, false, {
 								fileName: _jsxFileName,
-								lineNumber: 238,
+								lineNumber: 237,
 								columnNumber: 15
 							}, this), /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("p", {
 								className: "mt-3 font-display text-4xl italic transition-colors duration-500 group-hover:text-terracota lg:text-6xl text-chocolate",
 								children: "Ver el catálogo completo"
 							}, void 0, false, {
 								fileName: _jsxFileName,
-								lineNumber: 239,
+								lineNumber: 238,
 								columnNumber: 15
 							}, this)]
 						}, void 0, true, {
 							fileName: _jsxFileName,
-							lineNumber: 237,
+							lineNumber: 236,
 							columnNumber: 13
 						}, this)
 					}, void 0, false, {
 						fileName: _jsxFileName,
-						lineNumber: 236,
+						lineNumber: 235,
 						columnNumber: 11
 					}, this)
 				]
 			}, void 0, true, {
 				fileName: _jsxFileName,
-				lineNumber: 208,
+				lineNumber: 207,
 				columnNumber: 9
 			}, this)
 		}, void 0, false, {
 			fileName: _jsxFileName,
-			lineNumber: 207,
+			lineNumber: 206,
 			columnNumber: 7
 		}, this),
 		/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("div", {
 			className: "bg-nude/40 px-5",
 			children: /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(GeometricDivider, { variant: "asymmetric" }, void 0, false, {
 				fileName: _jsxFileName,
-				lineNumber: 249,
+				lineNumber: 248,
 				columnNumber: 9
 			}, this)
 		}, void 0, false, {
 			fileName: _jsxFileName,
-			lineNumber: 248,
+			lineNumber: 247,
 			columnNumber: 7
 		}, this),
 		/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(InstagramSection, {}, void 0, false, {
 			fileName: _jsxFileName,
-			lineNumber: 255,
+			lineNumber: 254,
 			columnNumber: 7
 		}, this),
 		/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(CountdownCTA, {}, void 0, false, {
 			fileName: _jsxFileName,
-			lineNumber: 258,
+			lineNumber: 257,
 			columnNumber: 7
 		}, this),
 		/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("div", {
 			className: "bg-nude px-5",
 			children: /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(GeometricDivider, { variant: "diamonds" }, void 0, false, {
 				fileName: _jsxFileName,
-				lineNumber: 262,
+				lineNumber: 261,
 				columnNumber: 9
 			}, this)
 		}, void 0, false, {
 			fileName: _jsxFileName,
-			lineNumber: 261,
+			lineNumber: 260,
 			columnNumber: 7
 		}, this),
 		/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("section", {
@@ -2419,19 +2417,19 @@ function Home() {
 										className: "inline-flex items-center gap-2 notch-frame-sm bg-chocolate/10 px-4 py-1.5 text-terracota mb-3",
 										children: [/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(Tag, { className: "h-3.5 w-3.5" }, void 0, false, {
 											fileName: _jsxFileName,
-											lineNumber: 278,
+											lineNumber: 277,
 											columnNumber: 23
 										}, this), /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("span", {
 											className: "eyebrow text-xs tracking-[0.3em] font-bold",
 											children: "✦ CÍRCULO PRIVADO ATELIER ✦"
 										}, void 0, false, {
 											fileName: _jsxFileName,
-											lineNumber: 279,
+											lineNumber: 278,
 											columnNumber: 23
 										}, this)]
 									}, void 0, true, {
 										fileName: _jsxFileName,
-										lineNumber: 277,
+										lineNumber: 276,
 										columnNumber: 21
 									}, this),
 									/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("h2", {
@@ -2440,7 +2438,7 @@ function Home() {
 											"Únete & recibe ",
 											/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("br", { className: "hidden sm:block" }, void 0, false, {
 												fileName: _jsxFileName,
-												lineNumber: 285,
+												lineNumber: 284,
 												columnNumber: 38
 											}, this),
 											/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("span", {
@@ -2448,13 +2446,13 @@ function Home() {
 												children: "15% de cortesía"
 											}, void 0, false, {
 												fileName: _jsxFileName,
-												lineNumber: 286,
+												lineNumber: 285,
 												columnNumber: 23
 											}, this)
 										]
 									}, void 0, true, {
 										fileName: _jsxFileName,
-										lineNumber: 284,
+										lineNumber: 283,
 										columnNumber: 21
 									}, this),
 									/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("p", {
@@ -2462,7 +2460,7 @@ function Home() {
 										children: "Suscríbete a nuestra correspondencia privada para obtener tu beneficio de bienvenida en tu primera compra, invitaciones a preventas y lanzamientos exclusivos."
 									}, void 0, false, {
 										fileName: _jsxFileName,
-										lineNumber: 291,
+										lineNumber: 290,
 										columnNumber: 21
 									}, this),
 									/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("div", {
@@ -2472,29 +2470,29 @@ function Home() {
 											children: "✦ 15% OFF INMEDIATO"
 										}, void 0, false, {
 											fileName: _jsxFileName,
-											lineNumber: 298,
+											lineNumber: 297,
 											columnNumber: 23
 										}, this), /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("span", {
 											className: "notch-frame-sm bg-chocolate/5 px-5 py-2.5 text-chocolate border border-chocolate/10 font-bold",
 											children: "✦ PREVENTAS PRIVÉ"
 										}, void 0, false, {
 											fileName: _jsxFileName,
-											lineNumber: 301,
+											lineNumber: 300,
 											columnNumber: 23
 										}, this)]
 									}, void 0, true, {
 										fileName: _jsxFileName,
-										lineNumber: 297,
+										lineNumber: 296,
 										columnNumber: 21
 									}, this)
 								] }, void 0, true, {
 									fileName: _jsxFileName,
-									lineNumber: 276,
+									lineNumber: 275,
 									columnNumber: 19
 								}, this)
 							}, void 0, false, {
 								fileName: _jsxFileName,
-								lineNumber: 275,
+								lineNumber: 274,
 								columnNumber: 17
 							}, this), /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("div", {
 								className: "lg:col-span-6 mt-10 lg:mt-0",
@@ -2508,7 +2506,7 @@ function Home() {
 												children: "Ingresa tu correo para desbloquear el beneficio:"
 											}, void 0, false, {
 												fileName: _jsxFileName,
-												lineNumber: 312,
+												lineNumber: 311,
 												columnNumber: 25
 											}, this),
 											/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("form", {
@@ -2521,7 +2519,7 @@ function Home() {
 														children: "Correo electrónico"
 													}, void 0, false, {
 														fileName: _jsxFileName,
-														lineNumber: 316,
+														lineNumber: 315,
 														columnNumber: 27
 													}, this),
 													/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("input", {
@@ -2534,7 +2532,7 @@ function Home() {
 														className: "w-full notch-frame-sm border border-chocolate/20 bg-marfil px-5 py-4 text-sm lg:text-base text-chocolate placeholder:text-chocolate/45 outline-none transition-all focus:border-terracota focus:bg-marfil sm:flex-1"
 													}, void 0, false, {
 														fileName: _jsxFileName,
-														lineNumber: 319,
+														lineNumber: 318,
 														columnNumber: 27
 													}, this),
 													/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("button", {
@@ -2542,22 +2540,22 @@ function Home() {
 														className: "btn-yei notch-frame-sm shrink-0 bg-chocolate text-marfil hover:bg-chocolate/90 shadow-lg px-8 py-4 font-semibold tracking-widest text-xs lg:text-sm cursor-pointer",
 														children: [/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("span", { children: "Canjear" }, void 0, false, {
 															fileName: _jsxFileName,
-															lineNumber: 321,
+															lineNumber: 320,
 															columnNumber: 29
 														}, this), /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(ArrowRight, { className: "h-4 w-4 text-terracota" }, void 0, false, {
 															fileName: _jsxFileName,
-															lineNumber: 322,
+															lineNumber: 321,
 															columnNumber: 29
 														}, this)]
 													}, void 0, true, {
 														fileName: _jsxFileName,
-														lineNumber: 320,
+														lineNumber: 319,
 														columnNumber: 27
 													}, this)
 												]
 											}, void 0, true, {
 												fileName: _jsxFileName,
-												lineNumber: 315,
+												lineNumber: 314,
 												columnNumber: 25
 											}, this),
 											/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("p", {
@@ -2565,13 +2563,13 @@ function Home() {
 												children: "Al suscribirte aceptas recibir novedades editoriales de YEI. Puedes darte de baja en cualquier momento."
 											}, void 0, false, {
 												fileName: _jsxFileName,
-												lineNumber: 325,
+												lineNumber: 324,
 												columnNumber: 25
 											}, this)
 										]
 									}, void 0, true, {
 										fileName: _jsxFileName,
-										lineNumber: 311,
+										lineNumber: 310,
 										columnNumber: 36
 									}, this) : /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("div", {
 										className: "notch-frame-sm bg-marfil p-6 sm:p-10 border-2 border-terracota/50 shadow-md",
@@ -2581,35 +2579,35 @@ function Home() {
 												className: "grid h-9 w-9 place-items-center bg-terracota text-marfil notch-frame-sm",
 												children: /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(Check, { className: "h-5 w-5 stroke-[2.5]" }, void 0, false, {
 													fileName: _jsxFileName,
-													lineNumber: 332,
+													lineNumber: 331,
 													columnNumber: 29
 												}, this)
 											}, void 0, false, {
 												fileName: _jsxFileName,
-												lineNumber: 331,
+												lineNumber: 330,
 												columnNumber: 27
 											}, this), /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("div", { children: [/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("p", {
 												className: "font-display text-2xl text-chocolate font-medium",
 												children: "¡Bienvenida al Círculo YEI!"
 											}, void 0, false, {
 												fileName: _jsxFileName,
-												lineNumber: 335,
+												lineNumber: 334,
 												columnNumber: 29
 											}, this), /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("p", {
 												className: "text-sm text-chocolate/75",
 												children: "Tu código de cortesía está listo para aplicarse:"
 											}, void 0, false, {
 												fileName: _jsxFileName,
-												lineNumber: 338,
+												lineNumber: 337,
 												columnNumber: 29
 											}, this)] }, void 0, true, {
 												fileName: _jsxFileName,
-												lineNumber: 334,
+												lineNumber: 333,
 												columnNumber: 27
 											}, this)]
 										}, void 0, true, {
 											fileName: _jsxFileName,
-											lineNumber: 330,
+											lineNumber: 329,
 											columnNumber: 25
 										}, this), /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("div", {
 											className: "mt-6 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4 notch-frame-sm bg-nude/70 p-5 border border-dashed border-terracota",
@@ -2618,18 +2616,18 @@ function Home() {
 												children: "CÓDIGO DE BIENVENIDA:"
 											}, void 0, false, {
 												fileName: _jsxFileName,
-												lineNumber: 346,
+												lineNumber: 345,
 												columnNumber: 29
 											}, this), /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("p", {
 												className: "font-mono text-3xl font-bold tracking-widest text-chocolate mt-1",
 												children: "YEI15"
 											}, void 0, false, {
 												fileName: _jsxFileName,
-												lineNumber: 349,
+												lineNumber: 348,
 												columnNumber: 29
 											}, this)] }, void 0, true, {
 												fileName: _jsxFileName,
-												lineNumber: 345,
+												lineNumber: 344,
 												columnNumber: 27
 											}, this), /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("button", {
 												type: "button",
@@ -2637,77 +2635,77 @@ function Home() {
 												className: "btn-yei notch-frame-sm bg-chocolate text-marfil hover:bg-chocolate/90 px-7 py-3 text-xs lg:text-sm font-bold cursor-pointer",
 												children: copied ? /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(import_jsx_dev_runtime.Fragment, { children: [/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(Check, { className: "h-4 w-4 text-terracota" }, void 0, false, {
 													fileName: _jsxFileName,
-													lineNumber: 355,
+													lineNumber: 354,
 													columnNumber: 33
 												}, this), /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("span", { children: "¡Copiado!" }, void 0, false, {
 													fileName: _jsxFileName,
-													lineNumber: 356,
+													lineNumber: 355,
 													columnNumber: 33
 												}, this)] }, void 0, true, {
 													fileName: _jsxFileName,
-													lineNumber: 354,
+													lineNumber: 353,
 													columnNumber: 39
 												}, this) : /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(import_jsx_dev_runtime.Fragment, { children: [/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(Copy, { className: "h-4 w-4" }, void 0, false, {
 													fileName: _jsxFileName,
-													lineNumber: 358,
+													lineNumber: 357,
 													columnNumber: 33
 												}, this), /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("span", { children: "Copiar cupón" }, void 0, false, {
 													fileName: _jsxFileName,
-													lineNumber: 359,
+													lineNumber: 358,
 													columnNumber: 33
 												}, this)] }, void 0, true, {
 													fileName: _jsxFileName,
-													lineNumber: 357,
+													lineNumber: 356,
 													columnNumber: 37
 												}, this)
 											}, void 0, false, {
 												fileName: _jsxFileName,
-												lineNumber: 353,
+												lineNumber: 352,
 												columnNumber: 27
 											}, this)]
 										}, void 0, true, {
 											fileName: _jsxFileName,
-											lineNumber: 344,
+											lineNumber: 343,
 											columnNumber: 25
 										}, this)]
 									}, void 0, true, {
 										fileName: _jsxFileName,
-										lineNumber: 329,
+										lineNumber: 328,
 										columnNumber: 32
 									}, this)
 								}, void 0, false, {
 									fileName: _jsxFileName,
-									lineNumber: 310,
+									lineNumber: 309,
 									columnNumber: 19
 								}, this)
 							}, void 0, false, {
 								fileName: _jsxFileName,
-								lineNumber: 309,
+								lineNumber: 308,
 								columnNumber: 17
 							}, this)]
 						}, void 0, true, {
 							fileName: _jsxFileName,
-							lineNumber: 273,
+							lineNumber: 272,
 							columnNumber: 15
 						}, this)
 					}, void 0, false, {
 						fileName: _jsxFileName,
-						lineNumber: 272,
+						lineNumber: 271,
 						columnNumber: 13
 					}, this)
 				}, void 0, false, {
 					fileName: _jsxFileName,
-					lineNumber: 271,
+					lineNumber: 270,
 					columnNumber: 11
 				}, this)
 			}, void 0, false, {
 				fileName: _jsxFileName,
-				lineNumber: 269,
+				lineNumber: 268,
 				columnNumber: 9
 			}, this)
 		}, void 0, false, {
 			fileName: _jsxFileName,
-			lineNumber: 268,
+			lineNumber: 267,
 			columnNumber: 7
 		}, this),
 		/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(ImageLightboxModal, {
@@ -2715,7 +2713,7 @@ function Home() {
 			onClose: () => setExpandedImage(null)
 		}, void 0, false, {
 			fileName: _jsxFileName,
-			lineNumber: 373,
+			lineNumber: 372,
 			columnNumber: 7
 		}, this)
 	] }, void 0, true, {
@@ -2737,19 +2735,19 @@ function EditorialTile({ img, name, slug, price, category, description, ratio, b
 					children: badge
 				}, void 0, false, {
 					fileName: _jsxFileName,
-					lineNumber: 407,
+					lineNumber: 406,
 					columnNumber: 19
 				}, this),
 				/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("div", {
 					className: "absolute top-3.5 right-3.5 z-20 notch-frame-sm bg-marfil/90 backdrop-blur-md p-2 text-chocolate shadow-md transition-transform group-hover:scale-110",
 					children: /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(Maximize2, { className: "h-4 w-4 text-terracota" }, void 0, false, {
 						fileName: _jsxFileName,
-						lineNumber: 413,
+						lineNumber: 412,
 						columnNumber: 11
 					}, this)
 				}, void 0, false, {
 					fileName: _jsxFileName,
-					lineNumber: 412,
+					lineNumber: 411,
 					columnNumber: 9
 				}, this),
 				/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("img", {
@@ -2761,12 +2759,12 @@ function EditorialTile({ img, name, slug, price, category, description, ratio, b
 					className: `${ratio} w-full object-cover transition-all duration-700 ease-out group-hover:scale-[1.04]`
 				}, void 0, false, {
 					fileName: _jsxFileName,
-					lineNumber: 417,
+					lineNumber: 416,
 					columnNumber: 9
 				}, this),
 				/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("div", { className: "absolute inset-0 bg-gradient-to-t from-chocolate/90 via-chocolate/30 to-transparent opacity-80 sm:opacity-0 transition-opacity duration-500 sm:group-hover:opacity-100" }, void 0, false, {
 					fileName: _jsxFileName,
-					lineNumber: 420,
+					lineNumber: 419,
 					columnNumber: 9
 				}, this),
 				/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("div", {
@@ -2777,7 +2775,7 @@ function EditorialTile({ img, name, slug, price, category, description, ratio, b
 							children: category
 						}, void 0, false, {
 							fileName: _jsxFileName,
-							lineNumber: 424,
+							lineNumber: 423,
 							columnNumber: 24
 						}, this),
 						/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("p", {
@@ -2785,7 +2783,7 @@ function EditorialTile({ img, name, slug, price, category, description, ratio, b
 							children: name
 						}, void 0, false, {
 							fileName: _jsxFileName,
-							lineNumber: 427,
+							lineNumber: 426,
 							columnNumber: 11
 						}, this),
 						price && /* @__PURE__ */ (void 0)("span", {
@@ -2793,7 +2791,7 @@ function EditorialTile({ img, name, slug, price, category, description, ratio, b
 							children: price
 						}, void 0, false, {
 							fileName: _jsxFileName,
-							lineNumber: 430,
+							lineNumber: 429,
 							columnNumber: 21
 						}, this),
 						/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("div", {
@@ -2802,16 +2800,16 @@ function EditorialTile({ img, name, slug, price, category, description, ratio, b
 								className: "label-xs inline-flex items-center gap-1.5 text-terracota text-xs tracking-widest font-bold",
 								children: [/* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(Eye, { className: "h-3.5 w-3.5" }, void 0, false, {
 									fileName: _jsxFileName,
-									lineNumber: 436,
+									lineNumber: 435,
 									columnNumber: 15
 								}, this), /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)("span", { children: "Tocar para expandir" }, void 0, false, {
 									fileName: _jsxFileName,
-									lineNumber: 437,
+									lineNumber: 436,
 									columnNumber: 15
 								}, this)]
 							}, void 0, true, {
 								fileName: _jsxFileName,
-								lineNumber: 435,
+								lineNumber: 434,
 								columnNumber: 13
 							}, this), /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(Link, {
 								to: "/producto/$slug",
@@ -2821,29 +2819,29 @@ function EditorialTile({ img, name, slug, price, category, description, ratio, b
 								children: "Ver ficha"
 							}, void 0, false, {
 								fileName: _jsxFileName,
-								lineNumber: 439,
+								lineNumber: 438,
 								columnNumber: 13
 							}, this)]
 						}, void 0, true, {
 							fileName: _jsxFileName,
-							lineNumber: 434,
+							lineNumber: 433,
 							columnNumber: 11
 						}, this)
 					]
 				}, void 0, true, {
 					fileName: _jsxFileName,
-					lineNumber: 423,
+					lineNumber: 422,
 					columnNumber: 9
 				}, this)
 			]
 		}, void 0, true, {
 			fileName: _jsxFileName,
-			lineNumber: 405,
+			lineNumber: 404,
 			columnNumber: 7
 		}, this)
 	}, void 0, false, {
 		fileName: _jsxFileName,
-		lineNumber: 404,
+		lineNumber: 403,
 		columnNumber: 10
 	}, this);
 }
@@ -2857,7 +2855,7 @@ function ImageLightboxModal({ item, onClose }) {
 		"aria-hidden": "true"
 	}, void 0, false, {
 		fileName: _jsxFileName,
-		lineNumber: 459,
+		lineNumber: 458,
 		columnNumber: 11
 	}, this), /* @__PURE__ */ (void 0)("div", {
 		className: "fixed inset-0 z-[110] flex items-center justify-center p-3 sm:p-6 lg:p-8 pointer-events-none",
@@ -2893,19 +2891,19 @@ function ImageLightboxModal({ item, onClose }) {
 					className: "flex items-center gap-2",
 					children: [/* @__PURE__ */ (void 0)("span", { className: "h-2 w-2 rotate-45 bg-terracota" }, void 0, false, {
 						fileName: _jsxFileName,
-						lineNumber: 488,
+						lineNumber: 487,
 						columnNumber: 19
 					}, this), /* @__PURE__ */ (void 0)("span", {
 						className: "font-mono text-xs tracking-widest text-chocolate font-bold uppercase",
 						children: [item.category, " · YEI COLECCIÓN"]
 					}, void 0, true, {
 						fileName: _jsxFileName,
-						lineNumber: 489,
+						lineNumber: 488,
 						columnNumber: 19
 					}, this)]
 				}, void 0, true, {
 					fileName: _jsxFileName,
-					lineNumber: 487,
+					lineNumber: 486,
 					columnNumber: 17
 				}, this), /* @__PURE__ */ (void 0)("button", {
 					type: "button",
@@ -2914,17 +2912,17 @@ function ImageLightboxModal({ item, onClose }) {
 					className: "grid h-9 w-9 place-items-center notch-frame-sm bg-chocolate/10 text-chocolate hover:bg-chocolate hover:text-marfil transition-colors cursor-pointer",
 					children: /* @__PURE__ */ (void 0)(X, { className: "h-5 w-5" }, void 0, false, {
 						fileName: _jsxFileName,
-						lineNumber: 494,
+						lineNumber: 493,
 						columnNumber: 19
 					}, this)
 				}, void 0, false, {
 					fileName: _jsxFileName,
-					lineNumber: 493,
+					lineNumber: 492,
 					columnNumber: 17
 				}, this)]
 			}, void 0, true, {
 				fileName: _jsxFileName,
-				lineNumber: 486,
+				lineNumber: 485,
 				columnNumber: 15
 			}, this), /* @__PURE__ */ (void 0)("div", {
 				className: "grid lg:grid-cols-12 gap-6 p-4 sm:p-8 items-center",
@@ -2940,22 +2938,22 @@ function ImageLightboxModal({ item, onClose }) {
 								className: "w-full max-h-[65vh] object-cover sm:object-contain object-center"
 							}, void 0, false, {
 								fileName: _jsxFileName,
-								lineNumber: 504,
+								lineNumber: 503,
 								columnNumber: 23
 							}, this)
 						}, void 0, false, {
 							fileName: _jsxFileName,
-							lineNumber: 503,
+							lineNumber: 502,
 							columnNumber: 21
 						}, this)
 					}, void 0, false, {
 						fileName: _jsxFileName,
-						lineNumber: 502,
+						lineNumber: 501,
 						columnNumber: 19
 					}, this)
 				}, void 0, false, {
 					fileName: _jsxFileName,
-					lineNumber: 501,
+					lineNumber: 500,
 					columnNumber: 17
 				}, this), /* @__PURE__ */ (void 0)("div", {
 					className: "lg:col-span-5 flex flex-col justify-between h-full",
@@ -2965,7 +2963,7 @@ function ImageLightboxModal({ item, onClose }) {
 							children: "✦ ALTA COSTURA YEI ✦"
 						}, void 0, false, {
 							fileName: _jsxFileName,
-							lineNumber: 512,
+							lineNumber: 511,
 							columnNumber: 21
 						}, this),
 						/* @__PURE__ */ (void 0)("h3", {
@@ -2973,7 +2971,7 @@ function ImageLightboxModal({ item, onClose }) {
 							children: item.name
 						}, void 0, false, {
 							fileName: _jsxFileName,
-							lineNumber: 515,
+							lineNumber: 514,
 							columnNumber: 21
 						}, this),
 						/* @__PURE__ */ (void 0)("p", {
@@ -2981,7 +2979,7 @@ function ImageLightboxModal({ item, onClose }) {
 							children: item.description
 						}, void 0, false, {
 							fileName: _jsxFileName,
-							lineNumber: 518,
+							lineNumber: 517,
 							columnNumber: 21
 						}, this),
 						/* @__PURE__ */ (void 0)("div", {
@@ -2991,68 +2989,68 @@ function ImageLightboxModal({ item, onClose }) {
 									className: "flex justify-between",
 									children: [/* @__PURE__ */ (void 0)("span", { children: "✦ DISPONIBILIDAD:" }, void 0, false, {
 										fileName: _jsxFileName,
-										lineNumber: 525,
+										lineNumber: 524,
 										columnNumber: 25
 									}, this), /* @__PURE__ */ (void 0)("span", {
 										className: "font-bold text-chocolate",
 										children: "Serie Limitada"
 									}, void 0, false, {
 										fileName: _jsxFileName,
-										lineNumber: 526,
+										lineNumber: 525,
 										columnNumber: 25
 									}, this)]
 								}, void 0, true, {
 									fileName: _jsxFileName,
-									lineNumber: 524,
+									lineNumber: 523,
 									columnNumber: 23
 								}, this),
 								/* @__PURE__ */ (void 0)("div", {
 									className: "flex justify-between",
 									children: [/* @__PURE__ */ (void 0)("span", { children: "✦ TALLAS:" }, void 0, false, {
 										fileName: _jsxFileName,
-										lineNumber: 531,
+										lineNumber: 530,
 										columnNumber: 25
 									}, this), /* @__PURE__ */ (void 0)("span", {
 										className: "font-bold text-chocolate",
 										children: "XS · S · M · L"
 									}, void 0, false, {
 										fileName: _jsxFileName,
-										lineNumber: 532,
+										lineNumber: 531,
 										columnNumber: 25
 									}, this)]
 								}, void 0, true, {
 									fileName: _jsxFileName,
-									lineNumber: 530,
+									lineNumber: 529,
 									columnNumber: 23
 								}, this),
 								/* @__PURE__ */ (void 0)("div", {
 									className: "flex justify-between",
 									children: [/* @__PURE__ */ (void 0)("span", { children: "✦ ENVÍO:" }, void 0, false, {
 										fileName: _jsxFileName,
-										lineNumber: 537,
+										lineNumber: 536,
 										columnNumber: 25
 									}, this), /* @__PURE__ */ (void 0)("span", {
 										className: "font-bold text-terracota",
 										children: "Gratuito a todo el país"
 									}, void 0, false, {
 										fileName: _jsxFileName,
-										lineNumber: 538,
+										lineNumber: 537,
 										columnNumber: 25
 									}, this)]
 								}, void 0, true, {
 									fileName: _jsxFileName,
-									lineNumber: 536,
+									lineNumber: 535,
 									columnNumber: 23
 								}, this)
 							]
 						}, void 0, true, {
 							fileName: _jsxFileName,
-							lineNumber: 523,
+							lineNumber: 522,
 							columnNumber: 21
 						}, this)
 					] }, void 0, true, {
 						fileName: _jsxFileName,
-						lineNumber: 511,
+						lineNumber: 510,
 						columnNumber: 19
 					}, this), /* @__PURE__ */ (void 0)("div", {
 						className: "mt-8 flex flex-col sm:flex-row gap-3.5",
@@ -3063,49 +3061,49 @@ function ImageLightboxModal({ item, onClose }) {
 							className: "btn-yei notch-frame-sm bg-chocolate text-marfil hover:bg-chocolate/90 flex-1 py-4 text-xs font-bold tracking-widest text-center justify-center cursor-pointer shadow-md",
 							children: [/* @__PURE__ */ (void 0)(ShoppingBag, { className: "h-4 w-4 text-terracota" }, void 0, false, {
 								fileName: _jsxFileName,
-								lineNumber: 550,
+								lineNumber: 549,
 								columnNumber: 23
 							}, this), /* @__PURE__ */ (void 0)("span", { children: "Ver Ficha y Comprar" }, void 0, false, {
 								fileName: _jsxFileName,
-								lineNumber: 551,
+								lineNumber: 550,
 								columnNumber: 23
 							}, this)]
 						}, void 0, true, {
 							fileName: _jsxFileName,
-							lineNumber: 547,
+							lineNumber: 546,
 							columnNumber: 21
 						}, this)
 					}, void 0, false, {
 						fileName: _jsxFileName,
-						lineNumber: 546,
+						lineNumber: 545,
 						columnNumber: 19
 					}, this)]
 				}, void 0, true, {
 					fileName: _jsxFileName,
-					lineNumber: 510,
+					lineNumber: 509,
 					columnNumber: 17
 				}, this)]
 			}, void 0, true, {
 				fileName: _jsxFileName,
-				lineNumber: 499,
+				lineNumber: 498,
 				columnNumber: 15
 			}, this)]
 		}, void 0, true, {
 			fileName: _jsxFileName,
-			lineNumber: 469,
+			lineNumber: 468,
 			columnNumber: 13
 		}, this)
 	}, void 0, false, {
 		fileName: _jsxFileName,
-		lineNumber: 468,
+		lineNumber: 467,
 		columnNumber: 11
 	}, this)] }, void 0, true, {
 		fileName: _jsxFileName,
-		lineNumber: 457,
+		lineNumber: 456,
 		columnNumber: 16
 	}, this) }, void 0, false, {
 		fileName: _jsxFileName,
-		lineNumber: 456,
+		lineNumber: 455,
 		columnNumber: 10
 	}, this);
 }

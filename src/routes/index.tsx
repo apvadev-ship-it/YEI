@@ -285,9 +285,9 @@ function Home() {
             <div className="grid gap-6 sm:gap-8">
               <EditorialTile
                 img={look3}
-                name="Blazer Chocolate Atelier"
+                name="Madrileño"
                 slug="blazer-chocolate-atelier"
-                price="$460.000 COP"
+                price="$150.000 COP"
                 category="Sastrería de Autor"
                 description="Estructura anatómica con hombreras suaves y forro en satín tono café tostado."
                 ratio="aspect-[3/4.2] sm:aspect-[3/4.4]"
@@ -295,9 +295,9 @@ function Home() {
                 onExpand={() =>
                   setExpandedImage({
                     img: look3,
-                    name: "Blazer Chocolate Atelier",
+                    name: "Madrileño",
                     slug: "blazer-chocolate-atelier",
-                    price: "$460.000 COP",
+                    price: "$150.000 COP",
                     category: "Sastrería de Autor",
                     description:
                       "Estructura anatómica con hombreras suaves y forro en satín tono café tostado.",

@@ -210,9 +210,9 @@ function Home() {
               />
               <EditorialTile
                 img={look4}
-                name="Camisa Seda Marfil"
+                name="Emiliana"
                 slug="camisa-seda-marfil"
-                price="$290.000 COP"
+                price="$150.000 COP"
                 category="Sastrería & Seda"
                 description="Seda 100% natural en tono marfil con cuello estructurado y botones en tono a juego."
                 ratio="aspect-[3/4.2] sm:aspect-[3/4.4]"
@@ -220,9 +220,9 @@ function Home() {
                 onExpand={() =>
                   setExpandedImage({
                     img: look4,
-                    name: "Camisa Seda Marfil",
+                    name: "Emiliana",
                     slug: "camisa-seda-marfil",
-                    price: "$290.000 COP",
+                    price: "$150.000 COP",
                     category: "Sastrería & Seda",
                     description:
                       "Seda 100% natural en tono marfil con cuello estructurado y botones en tono a juego.",

@@ -188,9 +188,9 @@ function Home() {
             <div className="grid gap-6 sm:gap-8">
               <EditorialTile
                 img={look1}
-                name="Vestido Satín Eterno"
+                name="Nala"
                 slug="vestido-satin-eterno"
-                price="$380.000 COP"
+                price="$120.000 COP"
                 category="Vestido de Noche"
                 description="Confeccionado en satín de alto gramaje con caída líquida y escote geométrico."
                 ratio="aspect-[3/4.2] sm:aspect-[3/4.4]"
@@ -199,9 +199,9 @@ function Home() {
                 onExpand={() =>
                   setExpandedImage({
                     img: look1,
-                    name: "Vestido Satín Eterno",
+                    name: "Nala",
                     slug: "vestido-satin-eterno",
-                    price: "$380.000 COP",
+                    price: "$120.000 COP",
                     category: "Vestido de Noche",
                     description:
                       "Confeccionado en satín de alto gramaje con caída líquida y escote geométrico. Silueta ajustada al bies.",
@@ -306,9 +306,9 @@ function Home() {
               />
               <EditorialTile
                 img={look5}
-                name="Vestido Noche Tinta"
+                name="Nala Rosa"
                 slug="vestido-noche-tinta"
-                price="$390.000 COP"
+                price="$120.000 COP"
                 category="Alta Noche"
                 description="Vestido midi en color tinta profunda con espalda descubierta y drapeado artesanal."
                 ratio="aspect-[3/4.2] sm:aspect-[3/4.4]"
@@ -318,9 +318,9 @@ function Home() {
                 onExpand={() =>
                   setExpandedImage({
                     img: look5,
-                    name: "Vestido Noche Tinta",
+                    name: "Nala Rosa",
                     slug: "vestido-noche-tinta",
-                    price: "$390.000 COP",
+                    price: "$120.000 COP",
                     category: "Alta Noche",
                     description:
                       "Vestido midi en color tinta profunda con espalda descubierta y drapeado artesanal.",

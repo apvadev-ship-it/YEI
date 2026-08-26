@@ -19,7 +19,7 @@ export type Product = {
 export const products: Product[] = [
   {
     slug: "vestido-satin-eterno",
-    name: "Vestido Satín Eterno",
+    name: "Nala negro",
     category: "Vestidos",
     price: 389000,
     images: [

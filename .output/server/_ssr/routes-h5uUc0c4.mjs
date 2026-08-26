@@ -11,7 +11,7 @@ import { _ as ChevronRight, a as Tag, b as Check, c as Play, d as Maximize2, f a
 import { t as ProductCard } from "./ProductCard-DDECvQps.mjs";
 import { t as Marquee } from "./Marquee-CqDuBXM9.mjs";
 import { t as createClient } from "../_libs/supabase__supabase-js.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/routes-CfgowgjB.js
+//#region node_modules/.nitro/vite/services/ssr/assets/routes-h5uUc0c4.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_dev_runtime = require_jsx_dev_runtime();
 var supabaseUrl = "";
@@ -2054,18 +2054,18 @@ function Home() {
 								columnNumber: 15
 							}, this), /* @__PURE__ */ (0, import_jsx_dev_runtime.jsxDEV)(EditorialTile, {
 								img: look4,
-								name: "Camisa Seda Marfil",
+								name: "Emiliana",
 								slug: "camisa-seda-marfil",
-								price: "$290.000 COP",
+								price: "$150.000 COP",
 								category: "Sastrería & Seda",
 								description: "Seda 100% natural en tono marfil con cuello estructurado y botones en tono a juego.",
 								ratio: "aspect-[3/4.2] sm:aspect-[3/4.4]",
 								delay: 80,
 								onExpand: () => setExpandedImage({
 									img: look4,
-									name: "Camisa Seda Marfil",
+									name: "Emiliana",
 									slug: "camisa-seda-marfil",
-									price: "$290.000 COP",
+									price: "$150.000 COP",
 									category: "Sastrería & Seda",
 									description: "Seda 100% natural en tono marfil con cuello estructurado y botones en tono a juego."
 								})

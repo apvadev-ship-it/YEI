@@ -1,7 +1,7 @@
 import { n as __toESM } from "../_runtime.mjs";
 import { t as require_jsx_dev_runtime } from "../_libs/react.mjs";
 import { n as require_react } from "../_libs/react+tanstack__react-query.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/products-DW6AoPBn.js
+//#region node_modules/.nitro/vite/services/ssr/assets/products-DoMR34Ps.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_dev_runtime = require_jsx_dev_runtime();
 var _jsxFileName = "/root/app/code/src/lib/cart.tsx";
@@ -146,9 +146,9 @@ var products = [
 	},
 	{
 		slug: "vestido-noche-tinta",
-		name: "Vestido Noche Tinta",
+		name: "Madrileño rosa",
 		category: "Vestidos",
-		price: 419e3,
+		price: 15e4,
 		images: ["https://cdn.builder.io/api/v1/image/assets%2Fd593854069c14b2bb2cc8227c9adc563%2F17c8553838664916a71146ec888c3612", "https://cdn.builder.io/api/v1/image/assets%2Fd593854069c14b2bb2cc8227c9adc563%2F7e0677a2a07347f299b57ecf142f0d67"],
 		alt: "Modelo con vestido negro palabra de honor y joyería dorada YEI",
 		description: "Escote corazón, cuerpo entallado y crepé de alta densidad. Pensado para las noches que se recuerdan.",

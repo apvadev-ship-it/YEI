@@ -5,13 +5,13 @@ import { t as require_jsx_dev_runtime } from "../_libs/react.mjs";
 import { n as require_react } from "../_libs/react+tanstack__react-query.mjs";
 import { t as motion$1 } from "../_libs/motion.mjs";
 import { t as Reveal } from "./Reveal-Bqu7TVky.mjs";
-import { a as products, i as heroImage } from "./products-DW6AoPBn.mjs";
+import { a as products, i as heroImage } from "./products-DoMR34Ps.mjs";
 import { g as Link } from "../_libs/@tanstack/react-router+[...].mjs";
 import { _ as ChevronRight, a as Tag, b as Check, c as Play, d as Maximize2, f as Instagram, g as Copy, h as ExternalLink, l as Pause, m as Eye, n as VolumeX, o as Sparkles, p as Heart, r as Volume2, s as ShoppingBag, t as X, u as MessageCircle, v as ChevronLeft, x as ArrowRight } from "../_libs/lucide-react.mjs";
-import { t as ProductCard } from "./ProductCard-CPUvo5rd.mjs";
+import { t as ProductCard } from "./ProductCard-JBRiAq2A.mjs";
 import { t as Marquee } from "./Marquee-CqDuBXM9.mjs";
 import { t as createClient } from "../_libs/supabase__supabase-js.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/routes-CHvuqT4V.js
+//#region node_modules/.nitro/vite/services/ssr/assets/routes-BwpX_ec9.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_dev_runtime = require_jsx_dev_runtime();
 var supabaseUrl = "";

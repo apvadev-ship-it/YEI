@@ -2,10 +2,10 @@ import { n as __toESM } from "../_runtime.mjs";
 import { t as require_jsx_dev_runtime } from "../_libs/react.mjs";
 import { n as require_react } from "../_libs/react+tanstack__react-query.mjs";
 import { t as motion } from "../_libs/motion.mjs";
-import { n as formatPrice, o as useCart } from "./products-DW6AoPBn.mjs";
+import { n as formatPrice, o as useCart } from "./products-DoMR34Ps.mjs";
 import { g as Link } from "../_libs/@tanstack/react-router+[...].mjs";
 import { b as Check, p as Heart, s as ShoppingBag } from "../_libs/lucide-react.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/ProductCard-CPUvo5rd.js
+//#region node_modules/.nitro/vite/services/ssr/assets/ProductCard-JBRiAq2A.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_dev_runtime = require_jsx_dev_runtime();
 var _jsxFileName = "/root/app/code/src/components/yei/ProductCard.tsx";

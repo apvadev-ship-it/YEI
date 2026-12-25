@@ -1,5 +1,8 @@
 # Guía técnica
 
+> [!NOTE]
+> Este repositorio guarda la primera versión de la tienda. Las imágenes del README muestran la que está en línea hoy en [yeiapparel.co](https://yeiapparel.co), cuyo código está en otro repositorio.
+
 Tienda hecha con React, TanStack Start, Tailwind CSS y Vite.
 
 ## Empezar
@@ -37,4 +40,4 @@ La sección de Instagram puede leer de Supabase con las variables `VITE_SUPABASE
 
 ## Publicar
 
-Cada `push` a `main` publica el worker `yei` en Cloudflare. La tienda actual, yeiapparel.co, usa otro repositorio.
+Cada `push` a `main` publica el worker `yei` en Cloudflare.
